@@ -1,0 +1,471 @@
+{
+  "members": [
+    {
+      "id": "nantaporn",
+      "nameTh": "รศ.ดร.นันทพร มูลรังษี",
+      "nameEn": "Assoc. Prof. Dr. Nanthaporn Moonrangsee",
+      "role": "หัวหน้าทีม (Team Leader) • LEQs × xAI Agri-Envi 2027",
+      "isLeader": true,
+      "department": "สาขาวิชาเคมีประยุกต์ / ภาควิชาเคมี",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "HYDROSPHERE • อุทกมณฑล & เคมีวิเคราะห์",
+      "accent": "#f59e0b",
+      "photo": "../assets/images/team/speaker_nantaporn.png",
+      "bio": "หัวหน้าทีมวิจัย LEQs × xAI Agri-Envi 2027 และผู้เชี่ยวชาญด้านเคมีวิเคราะห์ (Analytical Chemistry) เทคนิคการวิเคราะห์แบบไหล (Flow Injection Analysis) การวิเคราะห์ธาตุอาหารดินและพืช ตลอดจนการพัฒนาชุดทดสอบเชิงสีด้วยสมาร์ตโฟนเพื่อการเกษตรและสิ่งแวดล้อม",
+      "education": [
+        {
+          "level": "ปริญญาเอก",
+          "degree": "วิทยาศาสตรดุษฎีบัณฑิต (วท.ด.) สาขาวิชาเคมีวิเคราะห์",
+          "institution": "มหาวิทยาลัยเชียงใหม่",
+          "year": "พ.ศ. 2556",
+          "note": "ได้รับทุนโครงการปริญญาเอกกาญจนาภิเษก (คปก.)"
+        },
+        {
+          "level": "ปริญญาตรี",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาเคมี (เกียรตินิยมอันดับ 1)",
+          "institution": "มหาวิทยาลัยเชียงใหม่",
+          "year": "พ.ศ. 2544",
+          "note": "ได้รับทุนการศึกษา SAST"
+        }
+      ],
+      "responsibilities": [
+        "หัวหน้าทีมอำนวยการและกำกับยุทธศาสตร์โครงการ LEQs × xAI Agri-Envi 2027 และเครือข่ายสิ่งแวดล้อม มรภ.รำไพพรรณี",
+        "หัวหน้าชุดงานด้านอุทกมณฑล (Hydrosphere) การตรวจวิเคราะห์คุณภาพน้ำและธาตุอาหารดินด้วยเคมีวิเคราะห์และสมาร์ตโฟน",
+        "ผู้ร่วมวิจัยโครงการย่อยที่ 1 แผนงานวิจัย Strategic Fund 2570 ด้านจุลินทรีย์ดินประสิทธิภาพสูงร่วมกับถ่านชีวภาพ (Biochar)",
+        "พัฒนาโปรโตคอลสอบเทียบเซนเซอร์เคมีดิน/น้ำ และชุดทดสอบภาคสนามสำหรับโรงเรียนเครือข่าย GLOBE 2570"
+      ],
+      "researchAreas": [
+        "Analytical Chemistry",
+        "Flow Injection Analysis (FIA/SIA)",
+        "Smartphone Colorimetric Sensing",
+        "Soil & Plant Nutrient Analysis",
+        "Hydrosphere Water Quality",
+        "Phytochemical & Antioxidant Screening"
+      ],
+      "publications": [
+        {
+          "title": "Smartphone-based colorimetric procedure for determination of iodine value in vegetable oils and copper in catalysts",
+          "venue": "Journal of Analysis and Testing / Journal of Analytical Chemistry",
+          "year": "งานวิจัยระดับนานาชาติ",
+          "type": "International Journal"
+        },
+        {
+          "title": "พฤกษเคมีและกิจกรรมยับยั้งเอนไซม์แซนทีนออกซิเดสของสารสกัดจากผลมะม่วงหาวมะนาวโห่",
+          "venue": "วารสารวิชาการและวิจัย มทร.พระนคร",
+          "year": "TCI กลุ่ม 1",
+          "type": "National Journal"
+        },
+        {
+          "title": "การศึกษาฤทธิ์ต้านอนุมูลอิสระของสละและการพัฒนาเป็นผลิตภัณฑ์เพื่อชุมชนจังหวัดจันทบุรี",
+          "venue": "โครงการวิจัยคณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+          "year": "Applied Research",
+          "type": "Community Innovation"
+        }
+      ],
+      "projects": [
+        { "name": "LEQs-GLOBE RBRU 2570 Core System", "role": "หัวหน้าทีม & ผู้เชี่ยวชาญด้าน Hydrosphere", "link": "/_shortcuts/globe2027/" },
+        { "name": "NPxAI Soil Nutrient Analyzer", "role": "ที่ปรึกษาด้านเคมีวิเคราะห์ธาตุอาหารดิน", "link": "/G7_AI_LLM_Tools/7.1_วิจัยและแอป_AI/06_AI_Research/NPxAI/" },
+        { "name": "Edge xAI : LEQs-4D-AgriEnvi Portal", "role": "หัวหน้าทีมอำนวยการโครงการ", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/" }
+      ]
+    },
+    {
+      "id": "chewa",
+      "nameTh": "ผศ.ดร.ชีวะ ทัศนา",
+      "nameEn": "Asst. Prof. Dr. Chewa Thassana",
+      "role": "หัวหน้าชุดโครงการ Edge xAIoT • Thailand GLOBE Trainer",
+      "isLeader": false,
+      "department": "สาขาวิชาฟิสิกส์ / ภาควิชาฟิสิกส์และวิทยาศาสตร์ทั่วไป",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "EDGE xAIoT • ฟิสิกส์ประยุกต์ & ปัญญาประดิษฐ์",
+      "accent": "#10b981",
+      "photo": "../assets/images/team/speaker_chewa.png",
+      "bio": "สถาปนิกระบบนิเวศดิจิทัล LEQs × xAI Agri-Envi และ Thailand GLOBE Trainer เชี่ยวชาญด้านฟิสิกส์ประยุกต์ ฟิสิกส์เชิงคำนวณ สมองกลฝังตัว ESP32-S3 TinyML, Computer Vision (OpenCV/CNN) และแพลตฟอร์มเกษตรอัจฉริยะ Dual-Backend",
+      "education": [
+        {
+          "level": "ปริญญาเอก",
+          "degree": "ปรัชญาดุษฎีบัณฑิต (ปร.ด.) สาขาวิชาฟิสิกส์ประยุกต์",
+          "institution": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล.)",
+          "year": "พ.ศ. 2549 – 2555",
+          "note": "ฟิสิกส์ประยุกต์และฟิสิกส์เชิงคำนวณ"
+        },
+        {
+          "level": "ปริญญาโท",
+          "degree": "วิทยาศาสตรมหาบัณฑิต (วท.ม.) สาขาวิชาฟิสิกส์ประยุกต์",
+          "institution": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล.)",
+          "year": "พ.ศ. 2545 – 2549",
+          "note": "ฟิสิกส์ประยุกต์และวัสดุศาสตร์"
+        },
+        {
+          "level": "ปริญญาตรี",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาฟิสิกส์ (คอมพิวเตอร์และอิเล็กทรอนิกส์)",
+          "institution": "มหาวิทยาลัยนเรศวร",
+          "year": "พ.ศ. 2537 – 2540",
+          "note": "เน้นคอมพิวเตอร์และอิเล็กทรอนิกส์"
+        }
+      ],
+      "responsibilities": [
+        "ออกแบบสถาปัตยกรรม Full-Stack ระบบ Edge xAIoT, เฟิร์มแวร์ ESP32-S3 TinyML Neural Calibrator (MLP 10→16→16→5) และแอปมือถือ Flutter",
+        "หัวหน้าโครงการย่อยที่ 2 แผนงานวิจัย Strategic Fund 2570 ด้านเทคโนโลยี IoT และเซนเซอร์อัจฉริยะติดตามการดูดซับคาร์บอนสวนผลไม้",
+        "วิทยากรหลักค่ายอบรม LEQs-AgriEnvi-xAI และ Thailand GLOBE Trainer ขับเคลื่อนเครือข่าย 8 โรงเรียน ปีงบประมาณ 2570",
+        "จัดทำตำราวิชาการ XeLaTeX Masterclass, 8 ห้องปฏิบัติการเสมือน 3D/Web และระบบ Geo-xAI คาร์บอนสวนผลไม้ (LEQs-LESS)"
+      ],
+      "researchAreas": [
+        "Edge AI & TinyML (ESP32-S3)",
+        "Explainable AI (xAI) for Agriculture",
+        "Computational Physics & Astrophysics",
+        "HandySense IoT & Dual-Depth Sensing",
+        "Computer Vision (ML-DL-OpenCV)",
+        "3D Virtual Labs & STEM Education"
+      ],
+      "publications": [
+        {
+          "title": "Evolution of Contact Binary-Star: Orbital Period Change of DF Hydrae",
+          "venue": "Astrophysics & Binary Stars Research (ร่วมกับ N. Chote)",
+          "year": "พ.ศ. 2563",
+          "type": "Astrophysics"
+        },
+        {
+          "title": "The Effect of Zinc Oxide Nanoparticles on Growth of Sweet Chilli",
+          "venue": "Materials & Agricultural Physics Research",
+          "year": "พ.ศ. 2561",
+          "type": "Nanophysics & Agri"
+        },
+        {
+          "title": "การศึกษาการดูดกลืนแสงของสารละลายแอมโมเนียมคลอไรด์ด้วยกล่องสมองกลฝังตัว",
+          "venue": "การประชุมวิชาการระดับชาติ (ร่วมกับ ธนพัฒน์ ถิระวุฒิ)",
+          "year": "Embedded Physics",
+          "type": "National Conference"
+        },
+        {
+          "title": "การหาค่าแรงเข้าสู่ศูนย์กลางและความเร่งเนื่องจากแรงโน้มถ่วงของโลกอย่างง่าย โดยใช้เทคนิคเพนดูลัมกรวย & ฉนวนกันความร้อนจากเส้นใยใบยางพารา",
+          "venue": "วารสารวิชาการระดับชาติ / ThaiLIS",
+          "year": "พ.ศ. 2559 – 2562",
+          "type": "Physics Education & Materials"
+        }
+      ],
+      "projects": [
+        { "name": "Edge xAI : LEQs-4D-AgriEnvi Portal", "role": "สถาปนิกระบบ & วิทยากรหลัก", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/" },
+        { "name": "JC-AGRITecH + AI v1.0", "role": "ผู้พัฒนาร่วม (Embedded & TinyML)", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/" },
+        { "name": "GeoAI & LEQs-LESS คาร์บอนสวนผลไม้", "role": "ผู้พัฒนาและผู้เขียนตำรา 16 บท", "link": "/GeoAI/" }
+      ]
+    },
+    {
+      "id": "jirapat",
+      "nameTh": "ผศ.ดร.จิรภัทร จันทมาลี",
+      "nameEn": "Asst. Prof. Dr. Jirapat Janthamalee",
+      "role": "นักวิจัยและวิทยากรด้านปฐพีวิทยาและจุลชีววิทยาประยุกต์",
+      "isLeader": false,
+      "department": "สาขาวิชาจุลชีววิทยา",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "PEDOSPHERE • ธรณีมณฑล & จุลชีววิทยาดิน",
+      "accent": "#f97316",
+      "photo": "../assets/images/team/speaker_jiraporn.png",
+      "bio": "ผู้เชี่ยวชาญด้านจุลชีววิทยาสิ่งแวดล้อม การบำบัดมลพิษทางชีวภาพ (Bioremediation) ไมโครไบโอมในดิน (Soil Microbiome) และผู้ร่วมพัฒนาแพลตฟอร์มเกษตรอัจฉริยะ JC-AGRITecH + AI เพื่อพลวัตธาตุอาหารดินและเกษตรคาร์บอนต่ำ",
+      "education": [
+        {
+          "level": "ปริญญาเอก",
+          "degree": "วิทยาศาสตรดุษฎีบัณฑิต (วท.ด.) สาขาวิชาจุลชีววิทยา",
+          "institution": "จุฬาลงกรณ์มหาวิทยาลัย",
+          "year": "พ.ศ. 2554",
+          "note": "จุลชีววิทยาสิ่งแวดล้อมและการบำบัดทางชีวภาพ"
+        },
+        {
+          "level": "ปริญญาโท",
+          "degree": "วิทยาศาสตรมหาบัณฑิต (วท.ม.) สาขาวิชาจุลชีววิทยาทางอุตสาหกรรม",
+          "institution": "จุฬาลงกรณ์มหาวิทยาลัย",
+          "year": "พ.ศ. 2543",
+          "note": "จุลชีววิทยาอุตสาหกรรม"
+        },
+        {
+          "level": "ปริญญาตรี",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาจุลชีววิทยา",
+          "institution": "จุฬาลงกรณ์มหาวิทยาลัย",
+          "year": "พ.ศ. 2540",
+          "note": "จุลชีววิทยา"
+        }
+      ],
+      "responsibilities": [
+        "หัวหน้าโครงการย่อยที่ 1 แผนงานวิจัย Strategic Fund 2570 ด้านการพัฒนาและผลิตหัวเชื้อจุลินทรีย์ดินประสิทธิภาพสูงร่วมกับถ่านชีวภาพ (Biochar)",
+        "ผู้ร่วมวิจัยและผู้พัฒนาหลักแพลตฟอร์ม JC-AGRITecH + AI v1.0 เชื่อมโยงข้อมูลจุลชีววิทยาดินเข้ากับเซนเซอร์ NPK, pH, EC",
+        "วิทยากรผู้เชี่ยวชาญด้านธรณีมณฑล (Pedosphere) และห้องปฏิบัติการเสมือน Microbiology Colony Counter AI",
+        "พัฒนาระบบชีวภัณฑ์ร่วมปัญญาประดิษฐ์สำหรับสวนทุเรียนและไม้ผลเศรษฐกิจภาคตะวันออก"
+      ],
+      "researchAreas": [
+        "Environmental Microbiology",
+        "Soil Microbiome & Biochar",
+        "Bioremediation (Oil & Dye Removal)",
+        "NPK / pH / EC Soil Dynamics",
+        "Bio-Fertilizer & Low-Carbon Orchard",
+        "AI Colony Counting & Smart Farm"
+      ],
+      "publications": [
+        {
+          "title": "Treatment of Oily Bilge Water from Small Fishing Vessels by PUF-Immobilized Gordonia sp. JC11",
+          "venue": "Water, Air, & Soil Pollution (Chanthamalee J, Wongchitphimon T & Luepromchai E)",
+          "year": "ค.ศ. 2013",
+          "type": "International Journal (Scopus)"
+        },
+        {
+          "title": "Isolation and application of Gordonia sp. JC11 for removal of boat lubricants",
+          "venue": "Journal of General and Applied Microbiology (Chanthamalee J & Luepromchai E)",
+          "year": "ค.ศ. 2012",
+          "type": "International Journal (Scopus)"
+        },
+        {
+          "title": "การคัดแยกและศึกษาคุณสมบัติของ Aspergillus sp. KB2 ในการลดความเข้มสีย้อมกก",
+          "venue": "วารสารวิทยาศาสตร์ มข. (ร่วมกับ มธุรา อุณหศิริกุล, ณมนรัก คำฉัตร และ กมลชนก ปกาสิทธิ์)",
+          "year": "พ.ศ. 2558",
+          "type": "National Journal (TCI 1)"
+        },
+        {
+          "title": "ศักยภาพของแบคทีเรียที่แยกได้จากแหล่งปนเปื้อนสีย้อมในการลดความเข้มสีในน้ำเสียที่ได้จากการย้อมกก",
+          "venue": "วารสารวิทยาศาสตร์ มข. (นิตยา เลี้ยงถนอม และ จิรภัทร จันทมาลี)",
+          "year": "พ.ศ. 2556",
+          "type": "National Journal (TCI 1)"
+        }
+      ],
+      "projects": [
+        { "name": "JC-AGRITecH + AI v1.0 (HandySense)", "role": "ผู้วิจัยและผู้พัฒนาระบบร่วม", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/" },
+        { "name": "Lab 8: Microbiology Colony AI", "role": "ผู้เชี่ยวชาญด้านจุลชีววิทยา", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-microbiology-colony/" },
+        { "name": "Soil Tester & Parameter Sensor Suite", "role": "ที่ปรึกษาด้านคุณสมบัติดินและจุลินทรีย์", "link": "/soil_tester/" }
+      ]
+    },
+    {
+      "id": "namonrak",
+      "nameTh": "ผศ.ดร.ณมนรัก คำฉัตร",
+      "nameEn": "Asst. Prof. Dr. Namonrak Khamchat",
+      "role": "นักวิจัยและวิทยากรด้านชีวมณฑล พฤกษศาสตร์ และเชื้อราวิทยา",
+      "isLeader": false,
+      "department": "ภาควิชาชีววิทยา",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "BIOSPHERE • ชีวมณฑล พืช & เชื้อราวิทยา",
+      "accent": "#ec4899",
+      "photo": "../assets/images/team/speaker_namonruk.png",
+      "bio": "ผู้เชี่ยวชาญด้านพฤกษศาสตร์ ชีววิทยาพืช เชื้อราวิทยา (Mycology) ราเอนโดไฟต์ และราไมคอร์ไรซา มีบทบาทสำคัญในการขับเคลื่อนมิติชีวมณฑล (Biosphere) ฟีโนโลยีไม้ผล การวินิจฉัยโรคพืช และการประเมินมวลชีวภาพสวนผลไม้",
+      "education": [
+        {
+          "level": "ปริญญาเอก",
+          "degree": "ปรัชญาดุษฎีบัณฑิต (ปร.ด.) สาขาวิชาชีววิทยา / พฤกษศาสตร์",
+          "institution": "สายงานพฤกษศาสตร์และเชื้อราวิทยา (ร่วมวิจัยกับ ม.เกษตรศาสตร์ และ Kew Gardens)",
+          "year": "ระดับดุษฎีบัณฑิต",
+          "note": "เชี่ยวชาญราเอนโดไฟต์และไมคอร์ไรซา"
+        },
+        {
+          "level": "ปริญญาโท",
+          "degree": "วิทยาศาสตรมหาบัณฑิต (วท.ม.) สาขาวิชาพฤกษศาสตร์",
+          "institution": "คณะวิทยาศาสตร์ มหาวิทยาลัยเกษตรศาสตร์",
+          "year": "ระดับมหาบัณฑิต",
+          "note": "พฤกษศาสตร์"
+        },
+        {
+          "level": "ปริญญาตรี",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาเกษตรศาสตร์",
+          "institution": "คณะเกษตร มหาวิทยาลัยเกษตรศาสตร์",
+          "year": "ระดับบัณฑิต",
+          "note": "เกษตรศาสตร์"
+        }
+      ],
+      "responsibilities": [
+        "วิทยากรและผู้เชี่ยวชาญด้านชีวมณฑล (Biosphere) ขับเคลื่อนโปรโตคอล CLIM-15 ถึง CLIM-19 ในโครงการ LEQs-GLOBE 2570",
+        "ผู้ร่วมวิจัยโครงการย่อยที่ 1 และ 3 แผนงานวิจัย Strategic Fund 2570 ด้านจุลินทรีย์ดิน Biochar และห่วงโซ่อุปทานทุเรียน-มังคุดคาร์บอนต่ำ",
+        "ที่ปรึกษาฐานข้อมูลโรคพืชและฟีโนโลยีไม้ผลสำหรับแบบจำลอง Computer Vision (Lab 5 Plant Disease Vision AI)",
+        "ร่วมบริหารงานวิชาการและวิจัยของคณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี"
+      ],
+      "researchAreas": [
+        "Botany & Plant Physiology",
+        "Mycology & Endophytic Fungi",
+        "Mycorrhizal Symbiosis & Orchids",
+        "Biosphere & Fruit Phenology",
+        "Plant Disease Diagnosis",
+        "Bioremediation Fungi"
+      ],
+      "publications": [
+        {
+          "title": "ราเอนโดไฟต์ที่ผลิตกรดอินโดลอะซีติกและส่งเสริมการงอกของเมล็ดกล้วยไม้ลิ้นมังกร",
+          "venue": "วารสารวิชาการระดับชาติ (ThaiJO) (ร่วมกับ ผศ.อรรถกร คำฉัตร และคณะ)",
+          "year": "TCI Journal",
+          "type": "Botany & Mycology"
+        },
+        {
+          "title": "การคัดแยกและศึกษาคุณสมบัติของ Aspergillus sp. KB2 ในการลดความเข้มสีย้อมกก",
+          "venue": "วารสารวิทยาศาสตร์ มข. (ร่วมกับ ผศ.ดร.จิรภัทร จันทมาลี และคณะ)",
+          "year": "พ.ศ. 2558",
+          "type": "National Journal (TCI 1)"
+        },
+        {
+          "title": "การศึกษาความหลากหลายของเชื้อราเอนโดไฟต์และไมคอร์ไรซาในพืชท้องถิ่นและไม้ผลภาคตะวันออก",
+          "venue": "เครือข่ายวิจัยพฤกษศาสตร์ระดับชาติและนานาชาติ",
+          "year": "Ongoing Research",
+          "type": "Biodiversity & Agri"
+        }
+      ],
+      "projects": [
+        { "name": "LEQs-GLOBE RBRU 2570 (Biosphere CLIM-15–19)", "role": "ผู้เชี่ยวชาญด้านชีวมณฑลและฟีโนโลยี", "link": "/_shortcuts/globe2027/" },
+        { "name": "Lab 5: Plant Disease Vision AI", "role": "ที่ปรึกษาด้านโรคพืชและพฤกษศาสตร์", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-vision-ai/" },
+        { "name": "AI for Earth 2027 (Plant Doctor)", "role": "ผู้เชี่ยวชาญด้านชีววิทยาพืช", "link": "/G4_Environment_Climate_Energy/10_Environmental_Energy/ai4earth2027/" }
+      ]
+    },
+    {
+      "id": "atthakorn",
+      "nameTh": "ผศ.อรรถกร คำฉัตร",
+      "nameEn": "Asst. Prof. Atthakorn Khamchat",
+      "role": "วิทยากรหลักด้านสิ่งแวดล้อม Climate Change & คาร์บอนเครดิต",
+      "isLeader": false,
+      "department": "สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "CLIMATE & CARBON • สิ่งแวดล้อม & LESS/T-VER",
+      "accent": "#06b6d4",
+      "photo": "../assets/images/team/speaker_attaporn.png",
+      "bio": "ผู้เชี่ยวชาญด้านวิทยาศาสตร์สิ่งแวดล้อม การเปลี่ยนแปลงสภาพภูมิอากาศ เทคโนโลยีการจัดการขยะอินทรีย์ และที่ปรึกษาโครงการลดก๊าซเรือนกระจก (LESS) และคาร์บอนเครดิต (T-VER) สำหรับสวนผลไม้และชุมชนภาคตะวันออก",
+      "education": [
+        {
+          "level": "ปริญญาโท",
+          "degree": "วิทยาศาสตรมหาบัณฑิต (วท.ม.) ด้านสิ่งแวดล้อมและทรัพยากรศาสตร์",
+          "institution": "คณะสิ่งแวดล้อมและทรัพยากรศาสตร์ มหาวิทยาลัยมหิดล",
+          "year": "ระดับมหาบัณฑิต",
+          "note": "วิทยานิพนธ์ด้านวิศวกรรมสิ่งแวดล้อมและเรือไฟฟ้าชนิดผสม"
+        },
+        {
+          "level": "ปริญญาตรี",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) ด้านวิทยาศาสตร์สิ่งแวดล้อม",
+          "institution": "สถาบันอุดมศึกษาของรัฐ",
+          "year": "ระดับบัณฑิต",
+          "note": "วิทยาศาสตร์และเทคโนโลยีสิ่งแวดล้อม"
+        }
+      ],
+      "responsibilities": [
+        "วิทยากรหลัก (Lead Instructor) ร่วมถ่ายทอดองค์ความรู้ในค่ายอบรม Edge xAIoT : 4D-AgriEnvi และโครงการ LEQs-GLOBE 2570",
+        "หัวหน้าโครงการย่อยที่ 3 แผนงานวิจัย Strategic Fund 2570 ด้านการประเมินการกักเก็บคาร์บอนในดินและห่วงโซ่อุปทานสวนทุเรียน-มังคุดคาร์บอนต่ำ",
+        "ผู้เชี่ยวชาญและที่ปรึกษาโครงการลดก๊าซเรือนกระจก (LESS) และคาร์บอนเครดิต (T-VER) ภาคตะวันออก",
+        "ผู้ประสานงานเครือข่ายโรงเรียนและชุมชนในจังหวัดจันทบุรีและภาคตะวันออก"
+      ],
+      "researchAreas": [
+        "Environmental Science & Management",
+        "Climate Change & Carbon Sequestration",
+        "LESS & T-VER Carbon Credit Advisory",
+        "Organic Waste & Black Soldier Fly (BSF)",
+        "Environmental Impact & Noise Assessment",
+        "AIoT for Environmental Monitoring"
+      ],
+      "publications": [
+        {
+          "title": "การใช้หนอนแมลงวันลายในการกำจัดขยะอาหารในมหาวิทยาลัยราชภัฏรำไพพรรณี",
+          "venue": "ฐานข้อมูลงานวิจัยแห่งชาติ (วช. / NRCT)",
+          "year": "Environmental Tech",
+          "type": "National Research"
+        },
+        {
+          "title": "การประเมินระดับเสียงและสมรรถภาพการได้ยินในสภาพแวดล้อมการทำงาน",
+          "venue": "ฐานข้อมูลงานวิจัยแห่งชาติ (วช. / NRCT)",
+          "year": "Occupational Environment",
+          "type": "National Research"
+        },
+        {
+          "title": "การเปรียบเทียบในเชิงวิศวกรรมระหว่างเรือไฟฟ้าชนิดผสมกับเรือหางยาวเครื่องยนต์ดีเซล กรณีศึกษาคลองผดุงกรุงเกษม",
+          "venue": "วิทยานิพนธ์มหาบัณฑิต คณะสิ่งแวดล้อมและทรัพยากรศาสตร์ มหาวิทยาลัยมหิดล",
+          "year": "M.Sc. Thesis",
+          "type": "Clean Energy & Environment"
+        },
+        {
+          "title": "ราเอนโดไฟต์ที่ผลิตกรดอินโดลอะซีติกและส่งเสริมการงอกของเมล็ดกล้วยไม้ลิ้นมังกร (ผู้ร่วมวิจัย)",
+          "venue": "วารสารวิชาการระดับชาติ (ThaiJO)",
+          "year": "TCI Journal",
+          "type": "Co-authored Paper"
+        }
+      ],
+      "projects": [
+        { "name": "LEQs-GLOBE RBRU 2570 Core System", "role": "วิทยากรหลักด้าน Climate Change", "link": "/_shortcuts/globe2027/" },
+        { "name": "GeoAI & LEQs-LESS คาร์บอนสวนผลไม้", "role": "ผู้เชี่ยวชาญด้าน LESS/T-VER คาร์บอน", "link": "/GeoAI/" },
+        { "name": "LEQs 2026 Soil Infiltration Lab", "role": "ผู้เชี่ยวชาญด้านสิ่งแวดล้อมและน้ำ", "link": "/G4_Environment_Climate_Energy/10_Environmental_Energy/envi_job2026/leqs2026/" }
+      ]
+    },
+    {
+      "id": "niphat",
+      "nameTh": "รศ.ดร.นิภัทร เปี่ยมอรุณ",
+      "nameEn": "Assoc. Prof. Dr. Niphat Piam-arun",
+      "role": "นักวิจัยและวิทยากรด้านบรรยากาศ เคมีประยุกต์ & คาร์บอนฟุตพริ้นท์",
+      "isLeader": false,
+      "department": "สาขาวิชาเคมีประยุกต์ / ภาควิชาเคมี",
+      "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+      "sphere": "ATMOSPHERE • บรรยากาศ เคมี & VPD",
+      "accent": "#a855f7",
+      "photo": "../assets/images/team/speaker_niphat.png",
+      "bio": "รองศาสตราจารย์ผู้เชี่ยวชาญด้านเคมีประยุกต์ วิศวกรรมเคมี การวิเคราะห์เชิงสีด้วยสมาร์ตโฟน การบำบัดโลหะหนักในน้ำเสีย วิทยาศาสตร์บรรยากาศ สภาพอากาศจุลภาค (VPD) และคาร์บอนฟุตพริ้นท์ (Carbon Footprint)",
+      "education": [
+        {
+          "level": "ปริญญาเอก",
+          "degree": "ปรัชญาดุษฎีบัณฑิต (ปร.ด.) สาขาวิชาเคมีประยุกต์",
+          "institution": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล.)",
+          "year": "พ.ศ. 2554",
+          "note": "ได้รับทุนการศึกษาจากมหาวิทยาลัยราชภัฏรำไพพรรณี"
+        },
+        {
+          "level": "ปริญญาโท",
+          "degree": "วิทยาศาสตรมหาบัณฑิต (วท.ม.) สาขาวิชาเคมี",
+          "institution": "มหาวิทยาลัยเกษตรศาสตร์",
+          "year": "พ.ศ. 2547",
+          "note": "สาขาวิชาเคมี"
+        },
+        {
+          "level": "ปริญญาตรี (ใบที่ 2)",
+          "degree": "วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาคณิตศาสตร์",
+          "institution": "มหาวิทยาลัยรามคำแหง",
+          "year": "พ.ศ. 2547",
+          "note": "คณิตศาสตร์เชิงวิเคราะห์"
+        },
+        {
+          "level": "ปริญญาตรี (ใบที่ 1)",
+          "degree": "วิศวกรรมศาสตรบัณฑิต (วศ.บ.) สาขาวิชาวิศวกรรมเคมี",
+          "institution": "สถาบันเทคโนโลยีพระจอมเกล้าพระนครเหนือ (มจพ.)",
+          "year": "พ.ศ. 2544",
+          "note": "วิศวกรรมเคมี"
+        }
+      ],
+      "responsibilities": [
+        "หัวหน้าชุดงานด้านบรรยากาศ (Atmosphere) ขับเคลื่อนการตรวจวัดสภาพอากาศจุลภาค (Microclimate), VPD, ก๊าซเรือนกระจก และคุณภาพอากาศ (CLIM-01–05)",
+        "ผู้ร่วมวิจัยโครงการย่อยที่ 2 แผนงานวิจัย Strategic Fund 2570 และหัวหน้าโครงการย่อยด้านคาร์บอนฟุตพริ้นท์ (Carbon Footprint)",
+        "พัฒนาชุดทดสอบและวิธีการวิเคราะห์ทางเคมีด้วยกล้องสมาร์ตโฟนและนวัตกรรมการเรียนการสอนวิทยาศาสตร์",
+        "ที่ปรึกษาด้านเคมีสิ่งแวดล้อม การบำบัดน้ำเสียด้วยวัสดุชีวภาพ และแบบจำลองเชิงปริมาณ"
+      ],
+      "researchAreas": [
+        "Applied Chemistry & Chemical Engineering",
+        "Smartphone Colorimetric Analysis",
+        "Wastewater Heavy Metal Adsorption",
+        "Atmosphere & Microclimate (VPD)",
+        "Carbon Footprint & GHG Assessment",
+        "Chemistry Education Innovation"
+      ],
+      "publications": [
+        {
+          "title": "Smartphone-based colorimetric procedure for determination of iodine value in vegetable oils and copper in catalysts",
+          "venue": "International Analytical Chemistry Journals (ร่วมกับ รศ.ดร.นันทพร มูลรังษี)",
+          "year": "International Journal",
+          "type": "Smartphone Sensing"
+        },
+        {
+          "title": "Removal of Copper (II) Ions from Wastewater Using Chicken Eggshell in Fixed-Bed Columns",
+          "venue": "Environmental Chemistry & Wastewater Treatment Research",
+          "year": "Environmental Tech",
+          "type": "Biomaterial Adsorption"
+        },
+        {
+          "title": "พฤกษเคมีและกิจกรรมยับยั้งเอนไซม์แซนทีนออกซิเดสของสารสกัดจากผลมะม่วงหาวมะนาวโห่",
+          "venue": "วารสารวิชาการและวิจัย มทร.พระนคร",
+          "year": "TCI กลุ่ม 1",
+          "type": "Natural Products"
+        },
+        {
+          "title": "การออกแบบและพัฒนาชุดการทดลองเพื่อศึกษาตัวกำหนดปฏิกิริยา (Limiting Reagent) โดยใช้สมาร์ตโฟน",
+          "venue": "นวัตกรรมการเรียนการสอนเคมี",
+          "year": "STEM Education",
+          "type": "Educational Innovation"
+        }
+      ],
+      "projects": [
+        { "name": "Lab 2: VPD & Microclimate Simulator", "role": "ผู้เชี่ยวชาญด้านบรรยากาศและ VPD", "link": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-vpd-microclimate/" },
+        { "name": "LEQs-GLOBE RBRU 2570 (Atmosphere CLIM-01–05)", "role": "วิทยากรผู้เชี่ยวชาญด้านบรรยากาศ", "link": "/_shortcuts/globe2027/" },
+        { "name": "GeoAI & Carbon Footprint Assessment", "role": "นักวิจัยด้านคาร์บอนฟุตพริ้นท์", "link": "/GeoAI/" }
+      ]
+    }
+  ]
+}

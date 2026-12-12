@@ -1,0 +1,386 @@
+/* หน่วยบริการวิเคราะห์คุณภาพสิ่งแวดล้อมเพื่อท้องถิ่น — Services module styles
+   สืบทอดตัวแปรสีจาก ../../css/style.css (Deep Emerald-Obsidian Bio-Tech Glassmorphism) */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.svc-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 48px 20px 96px;
+}
+
+.svc-brand {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.svc-brand .svc-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.svc-brand .svc-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  color: var(--emerald-bright);
+  letter-spacing: 0.04em;
+}
+
+.svc-back {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+.svc-back:hover { color: var(--emerald-bright); }
+
+/* ---------- Hero ---------- */
+.svc-hero {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+.svc-hero-lead {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.svc-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.svc-hero-status-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border-glow);
+  color: var(--emerald-bright);
+}
+
+/* ---------- การ์ดสรุปบริการ 4 หมวด ---------- */
+.svc-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.svc-overview-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.svc-overview-card:hover, .svc-overview-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--border-glow);
+  outline: none;
+}
+
+.svc-overview-icon { font-size: 2rem; margin-bottom: 10px; }
+.svc-overview-name { font-family: var(--font-display); font-weight: 700; color: var(--text-primary); font-size: 1.05rem; margin-bottom: 8px; }
+.svc-overview-price { font-family: var(--font-mono); color: var(--emerald-bright); font-size: 0.95rem; margin-bottom: 4px; }
+.svc-overview-turnaround { color: var(--text-muted); font-size: 0.85rem; }
+
+/* ---------- ขั้นตอน / FAQ ---------- */
+.svc-section-title {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  font-size: 1.4rem;
+  text-align: center;
+  margin: 48px 0 24px;
+}
+
+.svc-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.svc-step-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 22px;
+  text-align: center;
+}
+
+.svc-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--emerald), var(--cyan));
+  color: #04120d;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.svc-step-card h3 { font-family: var(--font-display); color: var(--text-primary); font-size: 1rem; margin-bottom: 8px; }
+.svc-step-card p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.5; }
+
+.svc-faq-section { max-width: 760px; margin: 0 auto; }
+
+.svc-faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  margin-bottom: 10px;
+}
+
+.svc-faq-item summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.98rem;
+}
+
+.svc-faq-item p {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.svc-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.svc-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.svc-tab:hover { border-color: var(--border-glow); color: var(--text-primary); }
+.svc-tab.active {
+  background: linear-gradient(135deg, var(--emerald), var(--cyan));
+  color: #04120d;
+  border-color: transparent;
+  font-weight: 600;
+}
+
+.svc-panel { display: none; }
+.svc-panel.active { display: block; animation: svcFadeIn 0.25s ease; }
+
+@keyframes svcFadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.svc-panel-intro {
+  text-align: center;
+  color: var(--text-secondary);
+  max-width: 720px;
+  margin: 0 auto 28px;
+  font-size: 0.95rem;
+}
+
+.svc-table-wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+table.svc-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.svc-table th, table.svc-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+table.svc-table th {
+  font-family: var(--font-display);
+  color: var(--text-primary);
+  background: var(--bg-card-hover);
+  font-size: 0.82rem;
+}
+table.svc-table tr:last-child td { border-bottom: none; }
+table.svc-table td.price { font-family: var(--font-mono); color: var(--emerald-bright); white-space: nowrap; }
+table.svc-table td.method { font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted); }
+
+.svc-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.svc-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 18px;
+}
+.svc-card h4 { font-family: var(--font-display); color: var(--text-primary); margin-bottom: 8px; font-size: 1rem; }
+.svc-card p { color: var(--text-secondary); font-size: 0.86rem; margin-bottom: 12px; }
+.svc-card .svc-card-price { font-family: var(--font-mono); color: var(--emerald-bright); font-size: 0.85rem; margin-bottom: 10px; }
+
+.svc-card-flagship {
+  grid-column: 1 / -1;
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-glow);
+  background: var(--bg-card-hover);
+}
+.svc-card-flagship h4 { font-size: 1.15rem; }
+
+.svc-badge-online, .svc-badge-ready {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+}
+.svc-badge-online { background: rgba(16, 185, 129, 0.18); color: var(--emerald-bright); border: 1px solid var(--border-glow); }
+.svc-badge-ready { background: rgba(255, 255, 255, 0.06); color: var(--text-secondary); border: 1px solid var(--border-subtle); }
+
+.svc-summary-bar {
+  position: sticky;
+  bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--bg-card-hover);
+  border: 1px solid var(--border-glow);
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  box-shadow: var(--shadow-glow);
+  margin-top: 8px;
+}
+.svc-summary-bar .svc-total { font-family: var(--font-mono); color: var(--emerald-bright); font-size: 1.05rem; }
+
+.svc-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  margin-top: 24px;
+  display: none;
+}
+.svc-form.open { display: block; }
+.svc-form h3 { font-family: var(--font-display); color: var(--text-primary); margin-bottom: 16px; }
+
+.svc-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.svc-form label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+.svc-form input, .svc-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+}
+.svc-form input:focus, .svc-form textarea:focus {
+  outline: none;
+  border-color: var(--border-glow);
+}
+
+.svc-coc-fields { display: none; }
+.svc-coc-fields.show { display: grid; }
+
+.svc-success {
+  text-align: center;
+  padding: 40px 20px;
+}
+.svc-success .svc-quote-no {
+  font-family: var(--font-mono);
+  font-size: 1.4rem;
+  color: var(--emerald-bright);
+  margin: 12px 0;
+}
+
+.svc-field-error {
+  color: var(--rose);
+  font-size: 0.78rem;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  min-height: 1.1em;
+}
+
+.svc-form input.svc-invalid, .svc-form textarea.svc-invalid {
+  border-color: var(--rose);
+}
+
+.svc-form-error {
+  color: var(--rose);
+  font-size: 0.86rem;
+  margin-top: 10px;
+  min-height: 1.2em;
+}
+
+.svc-spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: svc-spin 0.7s linear infinite;
+  margin-right: 6px;
+  vertical-align: -2px;
+}
+
+@keyframes svc-spin {
+  to { transform: rotate(360deg); }
+}

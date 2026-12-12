@@ -1,0 +1,402 @@
+{
+  "meta": {
+    "title": "LEQs × xAI Agri-Envi 2027",
+    "subtitle": "ศูนย์รวมระบบนิเวศดิจิทัลปัญญาประดิษฐ์อธิบายได้เพื่อเกษตรและสิ่งแวดล้อม มรภ.รำไพพรรณี",
+    "lead": "รศ.ดร.นันทพร มูลรังษี (หัวหน้าทีม) และคณะทำงานศูนย์ LEQs 6 ท่าน คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
+    "updated": "2026-12-04",
+    "kpis": [
+      { "value": "24+", "label": "ระบบและสินทรัพย์ดิจิทัล", "sub": "รวบรวมจาก 6 เสาหลักทั่วเครื่อง" },
+      { "value": "8", "label": "ห้องปฏิบัติการเสมือน 3D/Web", "sub": "Interactive Simulators พร้อมใช้งาน" },
+      { "value": "19", "label": "กิจกรรม GLOBE Climate", "sub": "ครบ 4 ทรงกลมวิทยาศาสตร์โลก" },
+      { "value": "260+", "label": "ครู นักเรียน และเกษตรกร", "sub": "เป้าหมายอบรมและเครือข่าย 2570" }
+    ]
+  },
+  "pillars": [
+    { "id": "all", "name": "ทั้งหมด (All Assets)", "icon": "🌐" },
+    { "id": "edge-xaiot", "name": "Edge xAIoT & Smart Farm", "icon": "🤖" },
+    { "id": "globe-climate", "name": "LEQs-GLOBE 2027 & Climate", "icon": "🌍" },
+    { "id": "geoai-soil", "name": "GeoAI, Carbon & Soil xAI", "icon": "🛰️" },
+    { "id": "simulators", "name": "8 Virtual Labs & Simulators", "icon": "🧪" },
+    { "id": "mobile-hw", "name": "Mobile Apps & ESP32 Hardware", "icon": "📱" },
+    { "id": "docs-books", "name": "ข้อเสนอโครงการ หลักสูตร & ตำรา", "icon": "📚" }
+  ],
+  "assets": [
+    {
+      "id": "edge-xaiot-agrienvi",
+      "pillar": "edge-xaiot",
+      "title": "Edge xAI : LEQs-4D-AgriEnvi Portal",
+      "subtitle": "ระบบหลักโครงการอบรมและแดชบอร์ดสมาร์ทฟาร์ม 4 มิติ",
+      "status": "Production Online",
+      "statusType": "online",
+      "image": "assets/images/leqs_xai_hero_cover.jpg",
+      "description": "แพลตฟอร์ม Full-Stack เชื่อมต่อบอร์ด ESP32-S3 ATD3.5 ตรวจวัดดิน 2 ระดับความลึก, VPD, PAR พร้อมระบบลงทะเบียน Pre/Post-test, วุฒิบัตร, Admin CMS และ 8 Virtual Labs",
+      "tech": ["ESP32-S3", "TinyML", "PHP/SQLite", "PWA", "Flutter"],
+      "localUrl": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/",
+      "cloudUrl": "http://14.207.141.164/edge-xaiot-agrienvi/dashboard/index.php",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi"
+    },
+    {
+      "id": "jc-agritech-2026",
+      "pillar": "edge-xaiot",
+      "title": "JC-AGRITecH + AI v1.0 (HandySense Platform)",
+      "subtitle": "สมองกลฝังตัว TinyML Neural Calibrator & Autonomous Irrigator",
+      "status": "Local & GitHub Synced",
+      "statusType": "ready",
+      "image": "assets/images/pixar_smart_farm_hero.jpg",
+      "description": "สถาปัตยกรรม MLP 10→16→16→5 บน ESP32-S3 ชดเชย Thermal Drift & Cross-Sensitivity พร้อมระบบสลับโหมด 3 ทาง (Manual/Rule/AI CWSI) และ FastAPI + Streamlit Cockpit",
+      "tech": ["PlatformIO C++", "FastAPI", "Streamlit", "SQLAlchemy", "XeLaTeX"],
+      "localUrl": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/",
+      "cloudUrl": "https://github.com/Tsanaphy2023/JC-AGRITecH2026",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense"
+    },
+    {
+      "id": "handysense-awd",
+      "pillar": "edge-xaiot",
+      "title": "HandySense AWD (Alternate Wetting & Drying)",
+      "subtitle": "ระบบจัดการน้ำเปียกสลับแห้งลดก๊าซมีเทนในนาข้าว",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/real_web_dashboard_preview.jpg",
+      "description": "ระบบตรวจวัดระดับน้ำและควบคุมการให้น้ำแบบเปียกสลับแห้ง (AWD) เพื่อลดการปล่อยก๊าซเรือนกระจกและประหยัดน้ำในภาคเกษตรกรรม",
+      "tech": ["HandySense", "IoT", "Water Level", "Climate Smart"],
+      "localUrl": "/awd/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/handysense-awd"
+    },
+    {
+      "id": "webcam-jchome",
+      "pillar": "edge-xaiot",
+      "title": "JCHome Smart Farm AIoT 24/7 & Phenotyping",
+      "subtitle": "ระบบปฏิบัติการ 24/7 Soft-Sensor NPK/pH และกล้อง Imou",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/cv_agri_vision.jpg",
+      "description": "ระบบดูแลฟาร์มอัจฉริยะ 24/7 มาตรวิทยา ISO 5725/GUM, ชุดวัดแสง Wio Terminal TCS34725 และกล้อง Imou วิเคราะห์ลักษณะปรากฏของพืช (Phenotyping)",
+      "tech": ["Wio Terminal", "TCS34725", "Imou Vision", "ISO 5725"],
+      "localUrl": "/webcam-jchome/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/webcam-jchome"
+    },
+    {
+      "id": "leqs-globe-2027",
+      "pillar": "globe-climate",
+      "title": "LEQs-GLOBE RBRU 2570 Core System",
+      "subtitle": "ระบบรับสมัคร 8 โรงเรียนเครือข่าย + 19 กิจกรรม Climate Change",
+      "status": "Production Online",
+      "statusType": "online",
+      "image": "assets/images/climate_carbon_bg.png",
+      "description": "Dual-Backend Architecture (PHP/SQLite + Google Sheets Gateway) ฐานข้อมูล 6 มิติ, Admin CMS Glassmorphism, แจ้งเตือน 3 มิติ (Modal/Email/LINE API) และ Chatbot",
+      "tech": ["PHP PDO", "SQLite3", "Apps Script", "LINE API", "SHA-256 Cert"],
+      "localUrl": "/_shortcuts/globe2027/",
+      "cloudUrl": "https://scicenter.rbru.ac.th/globe2027/",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G4_Environment_Climate_Energy/4.1_GLOBE_ข้อมูลสิ่งแวดล้อมโรงเรียน/01_LEQs_GLOBE2027_Core"
+    },
+    {
+      "id": "globe-2026-data-xai",
+      "pillar": "globe-climate",
+      "title": "GLOBE 2026 Data xAI & School Reports",
+      "subtitle": "คลังข้อมูลสิ่งแวดล้อมโรงเรียนและระบบรายงานผล GLOBE",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/globe_logo.png",
+      "description": "รวบรวมข้อมูลสำรวจ GLOBE Observer, โครงงานวิจัยเยาวชน, ระบบวิเคราะห์ข้อมูลด้วย xAI (`globedataxai`) และรายงานผลเครือข่ายโรงเรียนภาคตะวันออก",
+      "tech": ["GLOBE Observer", "Data xAI", "Poster", "Reports"],
+      "localUrl": "/_shortcuts/globe2026/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G4_Environment_Climate_Energy/4.1_GLOBE_ข้อมูลสิ่งแวดล้อมโรงเรียน/02_GLOBE2026_Data_xAI"
+    },
+    {
+      "id": "ai4earth-2027",
+      "pillar": "globe-climate",
+      "title": "AI for Earth 2027 & Junior Earth AI",
+      "subtitle": "แพลตฟอร์ม AI เพื่อสิ่งแวดล้อม Waste Scanner & Plant Doctor",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/climate_carbon_bg.png",
+      "description": "ระบบคัดแยกขยะอัจฉริยะ (Waste Scanner), หมอพืช (Plant Doctor) และกิจกรรมเยาวชนรักษ์ชายฝั่งจันทบุรีด้วย AI",
+      "tech": ["PWA", "Vision AI", "Waste Scanner", "Plant Doctor"],
+      "localUrl": "/G4_Environment_Climate_Energy/10_Environmental_Energy/ai4earth2027/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G4_Environment_Climate_Energy/10_Environmental_Energy/ai4earth2027"
+    },
+    {
+      "id": "leqs-infiltration-2026",
+      "pillar": "globe-climate",
+      "title": "LEQs 2026 Soil Infiltration & Permeability Lab",
+      "subtitle": "ระบบทดสอบและจำลองอัตราการซึมน้ำของดิน (Constant/Falling Head)",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/real_web_dashboard_preview.jpg",
+      "description": "ชุดซอฟต์แวร์คำนวณค่าสัมประสิทธิ์การซึมผ่านของน้ำในดิน (Hydraulic Conductivity k), บ่อรูปพีระมิด 3D, รายงานมาตรฐาน ASTM และใบรับรองผลทดสอบห้องปฏิบัติการ",
+      "tech": ["ASTM Standard", "3D Simulator", "PHP/JS", "Lab Cert"],
+      "localUrl": "/G4_Environment_Climate_Energy/10_Environmental_Energy/envi_job2026/leqs2026/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G4_Environment_Climate_Energy/10_Environmental_Energy/envi_job2026/leqs2026"
+    },
+    {
+      "id": "geoai-less-carbon",
+      "pillar": "geoai-soil",
+      "title": "GeoAI & LEQs-LESS คาร์บอนสวนผลไม้",
+      "subtitle": "การประเมินกักเก็บคาร์บอนสวนผลไม้ด้วย GISTDA & Geo-xAI",
+      "status": "Local & Manual Ready",
+      "statusType": "ready",
+      "image": "assets/images/climate_carbon_bg.png",
+      "description": "ระบบแผนที่ภูมิสารสนเทศอัจฉริยะและคู่มือปฏิบัติการภาคสนาม LEQs-LESS สำหรับประเมินมวลชีวภาพและคาร์บอนเครดิตในสวนผลไม้จังหวัดจันทบุรี พร้อมตำรา 16 บท",
+      "tech": ["GeoAI", "GISTDA", "LESS Carbon", "Drone", "GPS"],
+      "localUrl": "/GeoAI/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/GeoAI"
+    },
+    {
+      "id": "npxai-soil-analyzer",
+      "pillar": "geoai-soil",
+      "title": "NPxAI Soil Nutrient Analyzer",
+      "subtitle": "ระบบตรวจวัดธาตุอาหารพืชอัตโนมัติ (Flutter + 3D CAD + คู่มือ)",
+      "status": "App & Book Ready",
+      "statusType": "ready",
+      "image": "assets/images/cover_npxai_final.jpg",
+      "description": "ระบบวิเคราะห์ธาตุอาหารดิน N-P-K แบบพกพาด้วยปัญญาประดิษฐ์อธิบายได้ พร้อมโครงสร้าง 3D CAD เครื่องวัด และคู่มือระบบ NPxAI ฉบับสมบูรณ์",
+      "tech": ["Flutter", "Edge AI", "3D CAD", "Spectroscopy"],
+      "localUrl": "/G7_AI_LLM_Tools/7.1_วิจัยและแอป_AI/06_AI_Research/NPxAI/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G7_AI_LLM_Tools/7.1_วิจัยและแอป_AI/06_AI_Research/NPxAI"
+    },
+    {
+      "id": "soil-tester-edge-xaiot",
+      "pillar": "geoai-soil",
+      "title": "Soil Tester & Parameter Sensor Suite",
+      "subtitle": "ระบบตรวจวัดคุณสมบัติดิน Edge xAIoT + คู่มืออบรมปฏิบัติการ",
+      "status": "Local Ready",
+      "statusType": "ready",
+      "image": "assets/images/leqs_agrienvi_master_pr_showcase.jpg",
+      "description": "เว็บแอปและเซิร์ฟเวอร์ AI วิเคราะห์ค่าดิน (`soil_tester`, `soil_parameter_sensor`) พร้อมคู่มืออบรมเชิงปฏิบัติการ Edge xAIoT for Digital Agriculture",
+      "tech": ["RS485 Modbus", "Soil AI Server", "Web App", "Workshop Manual"],
+      "localUrl": "/soil_tester/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/soil_tester"
+    },
+    {
+      "id": "sim-hub-all",
+      "pillar": "simulators",
+      "title": "ศูนย์รวม 8 ห้องปฏิบัติการเสมือน (Virtual Labs Hub)",
+      "subtitle": "ชุด Simulator ครบ 8 แล็บ: Soil 7-in-1, VPD, PAR, ESP32, Vision AI, Aquaculture, Colony",
+      "status": "Interactive Ready",
+      "statusType": "online",
+      "image": "assets/images/real_web_dashboard_preview.jpg",
+      "description": "ห้องทดลองเสมือนจริงสำหรับครูและนักเรียนฝึกปฏิบัติก่อนลงมือต่อวงจรจริง ครอบคลุม Soil 7-in-1, VPD Microclimate, Solar PAR, ESP32 Controller, Plant/Soil Vision AI, Aquaculture VFD และ Microbiology Colony",
+      "tech": ["HTML5 Canvas", "Physics Engine", "Web Simulation", "STEM"],
+      "localUrl": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/",
+      "cloudUrl": "http://14.207.141.164/edge-xaiot-agrienvi/simulators/",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators"
+    },
+    {
+      "id": "mobile-edge-xai-4d",
+      "pillar": "mobile-hw",
+      "title": "Edge xAI LEQs-4D Mobile App (APK / IPA / PWA)",
+      "subtitle": "แอปมือถือ Flutter ควบคุมและดูค่า Telemetry แบบเรียลไทม์",
+      "status": "Production Online",
+      "statusType": "online",
+      "image": "assets/images/real_mobile_app_preview.jpg",
+      "description": "คอมไพล์พร้อมติดตั้งทั้ง Android Release APK (28.6 MB), iOS IPA Payload (15.4 MB) และ Web PWA ผ่านพอร์ทัลดาวน์โหลดทางการ (0 warnings, 0 errors)",
+      "tech": ["Flutter 3.x", "Android APK", "iOS IPA", "PWA"],
+      "localUrl": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/download/",
+      "cloudUrl": "http://14.207.141.164/edge-xaiot-agrienvi/download/",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/download"
+    },
+    {
+      "id": "leqs-aiot-flutter",
+      "pillar": "mobile-hw",
+      "title": "LEQs_AIoT & JC-AgriTech xAI Modular 2027",
+      "subtitle": "แอป Flutter AIoT และเฟิร์มแวร์บอร์ด ESP32 Modular 2027",
+      "status": "Build Ready",
+      "statusType": "ready",
+      "image": "assets/images/pixar_smart_farm_hero.jpg",
+      "description": "ชุดแอปพลิเคชันมือถือ `LEQs_AIoT` (`leqs_aiot.apk`), `digital_agri_xai_mobile` และเฟิร์มแวร์บอร์ด `jc_agritech_xai` พร้อมคู่มือการโปรแกรมบอร์ด ESP32 RBRU",
+      "tech": ["Flutter", "ESP32", "Modular IoT", "BLE/Wi-Fi"],
+      "localUrl": "/G5_IoT_Drone_Electronics/5.2_หลักสูตรอบรม_AIoT/cmu_aiot/LEQs_AIoT/",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G5_IoT_Drone_Electronics/5.2_หลักสูตรอบรม_AIoT/cmu_aiot/LEQs_AIoT"
+    },
+    {
+      "id": "proposal-leqs-xai-workshop",
+      "pillar": "docs-books",
+      "title": "ข้อเสนอโครงการ LEQs-AgriEnvi-xAI & GLOBE 2570",
+      "subtitle": "เอกสารงบประมาณ หลักสูตร 5 Modules และแผนงาน 2569–2570",
+      "status": "Document Ready",
+      "statusType": "doc",
+      "image": "assets/images/leqs_agrienvi_master_pr_showcase.jpg",
+      "description": "รวมข้อเสนอโครงการอบรมครู-นักเรียน-เกษตรกร (งบ 76,000–120,000 บาท), โครงการ LEQs-GLOBE 2570 (งบ 80,000 บาท, 8 โรงเรียน), ร่าง MOU สสวท. 2570–2572 และบทร่างวิดีโอ 10 ตอน",
+      "tech": ["Proposal", "5 Modules", "7 UN SDGs", "MOU สสวท."],
+      "localUrl": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/poster.php",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/LEQs_AgriEnvi_xAI_Workshop_Proposal.md"
+    },
+    {
+      "id": "curriculum-bsc-agrienvi",
+      "pillar": "docs-books",
+      "title": "ร่างหลักสูตร วท.บ. Digital Agri-Envi & คลังตำรา PDF",
+      "subtitle": "หลักสูตรระดับปริญญาตรี + ตำรา Masterclass 4 เล่มหลัก",
+      "status": "Draft & Published",
+      "statusType": "doc",
+      "image": "assets/images/cover_npxai_final.jpg",
+      "description": "ร่างหลักสูตร B.Sc. Digital Agriculture & Environment (`00_bsc_heathagrienv`) ควบคู่คลังตำรา: คู่มือ NPxAI, คู่มือ Geo-xAI คาร์บอนสวนผลไม้, คู่มือ GLOBE2027 Masterclass และคู่มือ Edge xAIoT",
+      "tech": ["B.Sc. Curriculum", "XeLaTeX", "Open Textbook", "OBE"],
+      "localUrl": "/GeoAI/คู่มือปฏิบัติการภาคสนาม_LEQs-LESS_และ_Geo-xAI_คาร์บอนสวนผลไม้.pdf",
+      "cloudUrl": "",
+      "localPath": "/Applications/XAMPP/xamppfiles/htdocs/G2_Education_Curriculum_Exam/2.1_หลักสูตรและการพัฒนาหลักสูตร/00_bsc_heathagrienv"
+    }
+  ],
+  "simulators": [
+    { "id": "lab-soil-7in1", "name": "Lab 1: Soil 7-in-1 RS485", "desc": "จำลองการอ่านค่า NPK, pH, EC และความชื้นดินผ่าน Modbus RTU", "icon": "🌱", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-soil-7in1/" },
+    { "id": "lab-vpd-microclimate", "name": "Lab 2: VPD & Microclimate", "desc": "คำนวณ Vapor Pressure Deficit จาก SHT45 และเตือนภัยปากใบปิด", "icon": "🌡️", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-vpd-microclimate/" },
+    { "id": "lab-solar-par", "name": "Lab 3: Solar Dome & PAR", "desc": "วัดฟลักซ์รังสีแสงสังเคราะห์ (PAR) ด้วยเซนเซอร์ BH1750", "icon": "☀️", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-solar-par/" },
+    { "id": "lab-esp32-controller", "name": "Lab 4: ESP32-S3 Tri-Mode", "desc": "ควบคุมรีเลย์ 3 โหมด (Manual / Auto Rule / Autonomous AI)", "icon": "⚡", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-esp32-controller/" },
+    { "id": "lab-vision-ai", "name": "Lab 5: Plant Disease Vision AI", "desc": "ตรวจจับโรคใบพืชด้วยโครงข่ายประสาทเทียม CNN + Heatmap", "icon": "🍃", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-vision-ai/" },
+    { "id": "lab-soil-vision-ai", "name": "Lab 6: Soil Surface Vision AI", "desc": "ประเมินความชื้นและลักษณะเนื้อดินจากภาพถ่ายหน้าดิน", "icon": "🪨", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-soil-vision-ai/" },
+    { "id": "lab-aquaculture-vfd", "name": "Lab 7: Aquaculture DO & VFD", "desc": "จำลองการควบคุมออกซิเจนละลายในน้ำ (DO) และอินเวอร์เตอร์ VFD", "icon": "🐟", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-aquaculture-vfd/" },
+    { "id": "lab-microbiology-colony", "name": "Lab 8: Microbiology Colony AI", "desc": "นับจำนวนโคโลนีจุลินทรีย์อัตโนมัติด้วย Computer Vision", "icon": "🧫", "path": "/G3_Agri_Microbiology_SmartFarm/3.1_เกษตรทั่วไปและสมาร์ทฟาร์ม/handysense/edge-xaiot-agrienvi/simulators/lab-microbiology-colony/" }
+  ],
+  "roadmap": [
+    {
+      "phase": "Phase 1",
+      "period": "Q4 2569",
+      "title": "Consolidation & Single Source of Truth",
+      "subtitle": "รวมศูนย์ข้อมูลและสร้างพอร์ทัลแม่บท LEQs-xAI2027",
+      "status": "active",
+      "tasks": [
+        { "id": "p1-1", "text": "สแกนและรวบรวมระบบ LEQs, GLOBE, GeoAI และ xAI Agri-Envi ทั้งหมดในเครื่อง", "done": true },
+        { "id": "p1-2", "text": "จัดทำฐานข้อมูลแค็ตตาล็อกกลาง (ecosystem_catalog.json) และแผนแม่บท", "done": true },
+        { "id": "p1-3", "text": "พัฒนาเว็บพอร์ทัลกลาง LOQs-xAI2027 พร้อม Mini xAI Simulator & Roadmap Tracker", "done": true },
+        { "id": "p1-4", "text": "จัดระเบียบ Symlinks และสิทธิ์การเข้าถึงระหว่าง Local XAMPP กับ Cloud Server", "done": false }
+      ]
+    },
+    {
+      "phase": "Phase 2",
+      "period": "Q1 2570",
+      "title": "Unified Telemetry & Dual-Backend Gateway",
+      "subtitle": "เชื่อมโยง API โทรมาตรและมาตรฐานข้อมูลร่วมทั้ง 4 ระบบหลัก",
+      "status": "upcoming",
+      "tasks": [
+        { "id": "p2-1", "text": "เชื่อม REST API กลางระหว่าง Edge xAIoT (14.207.141.164) กับ GLOBE 2027 SQLite/Sheets", "done": false },
+        { "id": "p2-2", "text": "บังคับใช้มาตรฐาน Single-Decimal Soil Metric และ Dual-Decimal Air/VPD Metric", "done": false },
+        { "id": "p2-3", "text": "รวมระบบแจ้งเตือน 3 มิติ (Web Modal + HTML Email + LINE Messaging API)", "done": false },
+        { "id": "p2-4", "text": "ทดสอบระบบ Export รายงาน CSV (UTF-8 BOM) และ SHA-256 E-Certificate อัตโนมัติ", "done": false }
+      ]
+    },
+    {
+      "phase": "Phase 3",
+      "period": "Q2 2570",
+      "title": "Field Rollout: Workshop & 8-School GLOBE Network",
+      "subtitle": "ปฏิบัติการภาคสนาม อบรมครู-นักเรียน-เกษตรกร และเก็บข้อมูลจริง",
+      "status": "upcoming",
+      "tasks": [
+        { "id": "p3-1", "text": "จัดค่ายอบรม Edge xAIoT : 4D-AgriEnvi (50–60 คน) พร้อมแจกชุดบอร์ด ESP32-S3", "done": false },
+        { "id": "p3-2", "text": "คัดเลือกและขับเคลื่อน 8 โรงเรียนเครือข่าย LEQs-GLOBE 2570 (ครู 40 / นร. 160)", "done": false },
+        { "id": "p3-3", "text": "เก็บข้อมูลสำรวจ 4 ทรงกลมสิ่งแวดล้อมไม่น้อยกว่า 160 ชุดข้อมูล + 19 กิจกรรม Climate", "done": false },
+        { "id": "p3-4", "text": "ลงพื้นที่เก็บข้อมูลคาร์บอนสวนผลไม้จันทบุรีด้วยคู่มือ LEQs-LESS & Geo-xAI", "done": false }
+      ]
+    },
+    {
+      "phase": "Phase 4",
+      "period": "Q3–Q4 2570",
+      "title": "Academic Scaling, Curriculum & National Impact",
+      "subtitle": "ขยายผลหลักสูตร ตำรา Open-Access และเวทีประกวดระดับชาติ",
+      "status": "upcoming",
+      "tasks": [
+        { "id": "p4-1", "text": "ผลักดันร่างหลักสูตร วท.บ. Digital Agri-Envi เข้าสู่การพิจารณาของ มรภ.รำไพพรรณี", "done": false },
+        { "id": "p4-2", "text": "คัดเลือกโครงงานเยาวชน GLOBE และ Capstone Hackathon ส่งประกวดระดับชาติ สสวท.", "done": false },
+        { "id": "p4-3", "text": "เผยแพร่ชุดตำรา XeLaTeX Masterclass และโอเพนซอร์สโค้ดครบทั้ง 2 GitHub Orgs", "done": false },
+        { "id": "p4-4", "text": "สรุปรายงานผลสัมฤทธิ์ 7 UN SDGs และต่อยอด MOU สสวท. ปี 2570–2572", "done": false }
+      ]
+    }
+  ],
+  "sdgs": [
+    { "num": "SDG 2", "title": "Zero Hunger", "desc": "เกษตรแม่นยำสูงด้วย Soil 7-in-1 & NPxAI ลดต้นทุนปุ๋ยเคมี 15–25%", "color": "#DDA63A" },
+    { "num": "SDG 4", "title": "Quality Education", "desc": "ยกระดับสมรรถนะครูยุคใหม่ (TPACK/วPA) และ TCAS Portfolio เยาวชน", "color": "#C5192D" },
+    { "num": "SDG 9", "title": "Innovation & Infra", "desc": "Open Hardware (ESP32-S3) & Open-Source TinyML เพื่อชุมชนพึ่งพาตนเอง", "color": "#FD6925" },
+    { "num": "SDG 12", "title": "Responsible Prod.", "desc": "ระบบให้น้ำอัตโนมัติ 2 ระดับความลึก ประหยัดน้ำชลประทาน 20–30%", "color": "#BF8B2E" },
+    { "num": "SDG 13", "title": "Climate Action", "desc": "19 กิจกรรม Climate Change + เตือนภัย VPD & Geo-xAI Carbon", "color": "#3F7E44" },
+    { "num": "SDG 15", "title": "Life on Land", "desc": "ฟื้นฟูดินเสื่อมโทรม ตรวจวัด pH/EC และอัตราการซึมน้ำของดิน", "color": "#56C02B" },
+    { "num": "SDG 17", "title": "Partnerships", "desc": "เครือข่ายไตรภาคี มรภ.รำไพพรรณี – โรงเรียน – ชุมชน – สสวท.", "color": "#19486A" }
+  ],
+  "team": [
+    {
+      "id": "nantaporn",
+      "nameTh": "รศ.ดร.นันทพร มูลรังษี",
+      "nameEn": "Assoc. Prof. Dr. Nanthaporn Moonrangsee",
+      "role": "หัวหน้าทีม (Team Leader)",
+      "isLeader": true,
+      "sphere": "HYDROSPHERE • อุทกมณฑล & น้ำ",
+      "accent": "#f59e0b",
+      "photo": "assets/images/team/speaker_nantaporn.png",
+      "affiliation": "คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "เคมีประยุกต์, วิทยาศาสตร์ทางน้ำ, อุทกวิทยาสิ่งแวดล้อม (Hydrosphere) และการประเมินคุณภาพน้ำเพื่อการชลประทานเกษตร",
+      "tags": ["หัวหน้าทีม", "Hydrosphere", "เคมีประยุกต์", "Water Quality"]
+    },
+    {
+      "id": "chewa",
+      "nameTh": "ผศ.ดร.ชีวะ ทัศนา",
+      "nameEn": "Asst. Prof. Dr. Chewa Thassana",
+      "role": "หัวหน้าชุดโครงการ Edge xAIoT & GLOBE Trainer",
+      "isLeader": false,
+      "sphere": "EDGE xAIoT • ฟิสิกส์ & ปัญญาประดิษฐ์",
+      "accent": "#10b981",
+      "photo": "assets/images/team/speaker_chewa.png",
+      "affiliation": "สาขาวิชาฟิสิกส์ คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "AIoT เกษตรอัจฉริยะ, Edge AI (TinyML), ML-DL-OpenCV, ฟิสิกส์ประยุกต์, Environmental Sensing, HandySense ESP32 และ Thailand GLOBE Trainer",
+      "tags": ["Edge xAI", "TinyML", "ESP32-S3", "GLOBE Trainer"]
+    },
+    {
+      "id": "jirapat",
+      "nameTh": "ผศ.ดร.จิรภัทร จันทมาลี",
+      "nameEn": "Asst. Prof. Dr. Jirapat Janthamalee",
+      "role": "นักวิจัยและวิทยากรด้านปฐพีวิทยาและจุลชีววิทยา",
+      "isLeader": false,
+      "sphere": "PEDOSPHERE • ธรณีมณฑล & ดิน",
+      "accent": "#f97316",
+      "photo": "assets/images/team/speaker_jiraporn.png",
+      "affiliation": "สาขาวิชาจุลชีววิทยา คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "จุลชีววิทยาประยุกต์, ไมโครไบโอมในดิน (Soil Microbiome), พลวัตธาตุอาหาร NPK, pH & EC ดิน และระบบเกษตรอัจฉริยะ JC-AGRITecH",
+      "tags": ["Pedosphere", "Soil Microbiome", "NPK/pH/EC", "Bio-Agri"]
+    },
+    {
+      "id": "namonrak",
+      "nameTh": "ผศ.ดร.ณมนรัก คำฉัตร",
+      "nameEn": "Asst. Prof. Dr. Namonrak Khamchat",
+      "role": "นักวิจัยและวิทยากรด้านชีวมณฑลและพฤกษศาสตร์",
+      "isLeader": false,
+      "sphere": "BIOSPHERE • ชีวมณฑล & พืช",
+      "accent": "#ec4899",
+      "photo": "assets/images/team/speaker_namonruk.png",
+      "affiliation": "คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "พฤกษศาสตร์, ชีวมณฑล (Biosphere), ฟีโนโลยีของพืชผลไม้, ความหลากหลายทางชีวภาพ และการวินิจฉัยโรคพืชและแมลงศัตรูพืช",
+      "tags": ["Biosphere", "Phenology", "Plant Health", "Biodiversity"]
+    },
+    {
+      "id": "atthakorn",
+      "nameTh": "ผศ.อรรถกร คำฉัตร",
+      "nameEn": "Asst. Prof. Atthakorn Khamchat",
+      "role": "วิทยากรหลักด้านสิ่งแวดล้อมและ Climate Change",
+      "isLeader": false,
+      "sphere": "CLIMATE & CARBON • สิ่งแวดล้อม & คาร์บอน",
+      "accent": "#06b6d4",
+      "photo": "assets/images/team/speaker_attaporn.png",
+      "affiliation": "สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "วิทยาศาสตร์สิ่งแวดล้อม, การเปลี่ยนแปลงสภาพภูมิอากาศ, Carbon Footprint & Sequestration ในสวนผลไม้, AIoT และ Edge AI เพื่อสิ่งแวดล้อม",
+      "tags": ["Climate Change", "Carbon LESS", "AIoT", "Envi Science"]
+    },
+    {
+      "id": "niphat",
+      "nameTh": "รศ.ดร.นิภัทร เปี่ยมอรุณ",
+      "nameEn": "Assoc. Prof. Dr. Niphat Piam-arun",
+      "role": "นักวิจัยและวิทยากรด้านบรรยากาศและคาร์บอนฟุตพริ้นท์",
+      "isLeader": false,
+      "sphere": "ATMOSPHERE • บรรยากาศ & VPD",
+      "accent": "#a855f7",
+      "photo": "assets/images/team/speaker_niphat.png",
+      "affiliation": "สาขาวิชาเคมีประยุกต์ คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
+      "expertise": "วิทยาศาสตร์และฟิสิกส์บรรยากาศ, สภาพอากาศจุลภาค (Microclimate), Vapor Pressure Deficit (VPD), ก๊าซเรือนกระจก และ Carbon Footprint",
+      "tags": ["Atmosphere", "Microclimate", "VPD", "Carbon Footprint"]
+    }
+  ]
+}

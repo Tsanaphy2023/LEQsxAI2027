@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEQs × xAI Agri-Envi 2027 | ศูนย์รวมระบบนิเวศดิจิทัลเกษตรและสิ่งแวดล้อม มรภ.รำไพพรรณี</title>
+  <meta name="description" content="ศูนย์รวมระบบนิเวศดิจิทัล LEQs และ Explainable AI (xAI) เพื่อเกษตรดิจิทัลและสิ่งแวดล้อม ปี 2570 มหาวิทยาลัยราชภัฏรำไพพรรณี">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-logos">
+          <img src="assets/images/scirbru_logo.png" alt="Sci RBRU">
+          <img src="assets/images/globe_logo.png" alt="GLOBE Thailand">
+        </div>
+        <div class="brand-text">
+          <strong class="brand-title-full">LEQs × xAI Agri-Envi 2027</strong>
+          <strong class="brand-title-short">LEQs</strong>
+          <span>หน่วยบริการวิเคราะห์คุณภาพสิ่งแวดล้อมเพื่อท้องถิ่น</span>
+        </div>
+      </a>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="navPanel">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-panel" id="navPanel">
+        <ul class="nav-links">
+          <li><a href="services/index.php"><strong>บริการ</strong></a></li>
+          <li><a href="#inventory">ระบบ</a></li>
+          <li><a href="#simulators">ห้องปฏิบัติการ</a></li>
+          <li><a href="#roadmap">แผนพัฒนา</a></li>
+          <li><a href="#team">ทีมวิจัย</a></li>
+          <li class="nav-more">
+            <button type="button" class="nav-more-btn" id="navMoreBtn" aria-haspopup="true" aria-expanded="false" aria-controls="navMoreMenu">
+              เพิ่มเติม <span class="nav-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-more-menu" id="navMoreMenu">
+              <li><a href="#architecture">สถาปัตยกรรม 4 ชั้น</a></li>
+              <li><a href="#xai-lab">ทดลอง xAI</a></li>
+              <li><a href="#sdgs">7 UN SDGs</a></li>
+              <li><a href="http://14.207.141.164/edge-xaiot-agrienvi/dashboard/index.php" target="_blank" rel="noopener">Live Dashboard ↗</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a class="nav-cta" href="services/index.php">
+          <span>ขอรับบริการ</span> ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="pulse-dot"></span>
+              <span>Unified Ecosystem Hub • ปีงบประมาณ 2569–2570 • มรภ.รำไพพรรณี</span>
+            </div>
+            <h1>
+              หน่วยบริการวิเคราะห์คุณภาพสิ่งแวดล้อมเพื่อท้องถิ่น<br>
+              <span class="gradient-text" style="font-size:0.6em;">ภายใต้ระบบนิเวศดิจิทัล LEQs × xAI Agri-Envi 2027</span>
+            </h1>
+            <p class="hero-desc">
+              ปีแรกเปิดให้บริการวิเคราะห์คุณภาพน้ำคิดราคาตามพารามิเตอร์ พร้อมบริการวิชาการฟรี, ระบบ AI + IoT Smart Farm ที่ใช้งานจริงแล้ว
+              และบริการพัฒนาซอฟต์แวร์ — รวบรวมอยู่ในพอร์ทัลกลางเดียวกับระบบสมาร์ทฟาร์ม Edge xAIoT, เครือข่ายสิ่งแวดล้อม LEQs-GLOBE 2570,
+              คาร์บอนสวนผลไม้ Geo-xAI, 8 ห้องปฏิบัติการเสมือนจริง และแอปพลิเคชันมือถือ
+              โดยทีมวิจัยศูนย์ LEQs คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี นำโดย <strong>รศ.ดร.นันทพร มูลรังษี (หัวหน้าทีม)</strong> และคณาจารย์ผู้เชี่ยวชาญรวม 6 ท่าน
+            </p>
+
+            <!-- Interactive LEQs-xAI Acronym -->
+            <div class="acronym-bar" role="tablist" aria-label="ความหมายตัวย่อ LEQs-xAI">
+              <button class="acronym-pill active" data-key="L"><strong>L</strong>Learning</button>
+              <button class="acronym-pill" data-key="E"><strong>E</strong>Edge AI</button>
+              <button class="acronym-pill" data-key="Q"><strong>Q</strong>Quantitative</button>
+              <button class="acronym-pill" data-key="s"><strong>s</strong>Smart IoT</button>
+              <button class="acronym-pill" data-key="xAI"><strong>xAI</strong>Explainable AI</button>
+            </div>
+            <div id="acronymDetail" class="acronym-detail">
+              L — Learning &amp; Teacher Literacy: การเรียนรู้เชิงรุก (Active Learning) และเสริมสมรรถนะครู-เยาวชนในศตวรรษที่ 21 (TPACK / วPA / TCAS)
+            </div>
+
+            <div class="hero-actions">
+              <a href="services/index.php" class="btn btn-primary">ขอรับบริการวิเคราะห์ตัวอย่าง →</a>
+              <a href="#inventory" class="btn btn-outline">สำรวจคลังระบบทั้งหมด</a>
+              <a href="#roadmap" class="btn btn-outline">ดูแผนพัฒนา 4 ระยะ</a>
+              <a href="http://14.207.141.164/edge-xaiot-agrienvi/download/" target="_blank" rel="noopener" class="btn btn-outline">ดาวน์โหลดแอป APK / IPA</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img src="assets/images/leqs_xai_hero_cover.jpg" alt="LEQs xAI Agri-Envi Showcase">
+            <div class="hero-visual-overlay">
+              <span class="tag">EDGE xAIoT • GLOBE 2027 • GEO-xAI CARBON</span>
+              <h3>จากสมองกลฝังตัว ESP32-S3 สู่เครือข่ายสิ่งแวดล้อมโลก</h3>
+              <p>Dual-Backend PHP/SQLite + Google Sheets + TinyML On-Device + 19 กิจกรรม Climate Change</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive KPI Strip -->
+        <div id="kpiStrip" class="kpi-strip"></div>
+      </div>
+    </section>
+
+    <!-- Section 1: Unified Asset Inventory Explorer -->
+    <section id="inventory">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">01 / Comprehensive Asset Inventory</div>
+            <h2 class="section-title">คลังระบบ โครงการ และเอกสารทั้งหมดที่รวบรวมจากเครื่อง</h2>
+            <p class="section-desc">
+              จัดหมวดหมู่สินทรัพย์ดิจิทัล LEQs และ xAI Agri-Envi ออกเป็น 6 เสาหลัก พร้อมปุ่มเปิดใช้งานจริงทั้งบน Localhost (XAMPP) และเซิร์ฟเวอร์คลาวด์
+            </p>
+          </div>
+          <div id="assetCount" style="font-family:var(--font-mono);font-size:0.84rem;color:var(--emerald-bright);"></div>
+        </div>
+
+        <div class="filter-toolbar">
+          <div id="pillarTabs" class="pillar-tabs"></div>
+          <div class="search-box">
+            <input id="assetSearch" type="search" placeholder="ค้นหาระบบ เช่น GLOBE, ESP32, NPxAI, GeoAI..." aria-label="ค้นหาระบบ">
+          </div>
+        </div>
+
+        <div id="assetGrid" class="asset-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: 4-Layer System Architecture -->
+    <section id="architecture">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">02 / Unified System Architecture</div>
+            <h2 class="section-title">สถาปัตยกรรมระบบนิเวศแบบบูรณาการ 4 ชั้น</h2>
+            <p class="section-desc">
+              เชื่อมโยงตั้งแต่ฮาร์ดแวร์ตรวจวัดภาคสนาม สมองกลฝังตัว TinyML ฐานข้อมูลคู่ขนาน (Dual-Backend) ไปจนถึงพอร์ทัลกลางและแอปมือถือ
+            </p>
+          </div>
+        </div>
+
+        <div class="arch-stack">
+          <div class="arch-layer">
+            <div class="arch-meta">
+              <div class="arch-badge">Layer 1 • Field Sensing</div>
+              <h3>ฮาร์ดแวร์และเซนเซอร์ภาคสนาม</h3>
+            </div>
+            <div class="arch-nodes">
+              <div class="arch-node">ESP32-S3 ATD3.5<small>Dual-Core 240MHz • 3.5" Touch</small></div>
+              <div class="arch-node">Soil 7-in-1 &amp; Soil Stick<small>Dual-Depth 0–10 / 10–30 cm RS485</small></div>
+              <div class="arch-node">SHT45 + BH1750<small>Microclimate VPD &amp; Solar PAR</small></div>
+              <div class="arch-node">Wio Terminal + Drone GeoAI<small>TCS34725 + Imou + GISTDA LESS</small></div>
+            </div>
+          </div>
+
+          <div class="arch-layer">
+            <div class="arch-meta">
+              <div class="arch-badge">Layer 2 • Edge xAI</div>
+              <h3>ปัญญาประดิษฐ์ฝังตัวและ xAI</h3>
+            </div>
+            <div class="arch-nodes">
+              <div class="arch-node">TinyML Neural Calibrator<small>MLP 10→16→16→5 (&lt;2.2 KB Flash)</small></div>
+              <div class="arch-node">Autonomous CWSI Irrigator<small>Tri-Mode: Manual / Rule / AI</small></div>
+              <div class="arch-node">CNN Plant &amp; Soil Vision<small>Disease Heatmap &amp; Colony AI</small></div>
+              <div class="arch-node">xAI Reasoner Engine<small>Physics-Aware 5-Layer Guardrails</small></div>
+            </div>
+          </div>
+
+          <div class="arch-layer">
+            <div class="arch-meta">
+              <div class="arch-badge">Layer 3 • Dual-Backend</div>
+              <h3>โครงสร้างฐานข้อมูลคู่ขนาน</h3>
+            </div>
+            <div class="arch-nodes">
+              <div class="arch-node">Local Edge XAMPP<small>PHP PDO + SQLite3 + Admin CMS</small></div>
+              <div class="arch-node">AI Telemetry Server<small>FastAPI + Streamlit Cockpit</small></div>
+              <div class="arch-node">Cloud Production<small>14.207.141.164 &amp; scicenter.rbru.ac.th</small></div>
+              <div class="arch-node">Google Sheets &amp; LINE API<small>6-Domain Sync + 3D Auto Notify</small></div>
+            </div>
+          </div>
+
+          <div class="arch-layer">
+            <div class="arch-meta">
+              <div class="arch-badge">Layer 4 • Applications</div>
+              <h3>พอร์ทัล แล็บเสมือน และสื่อวิชาการ</h3>
+            </div>
+            <div class="arch-nodes">
+              <div class="arch-node">LOQs-xAI2027 Master Hub<small>Single Entry Point &amp; Roadmap</small></div>
+              <div class="arch-node">8 Interactive Virtual Labs<small>STEM Simulators สำหรับครู-นร.</small></div>
+              <div class="arch-node">Flutter Apps (APK/IPA/PWA)<small>Edge xAI LEQs-4D • NPxAI • AIoT</small></div>
+              <div class="arch-node">Open Textbooks &amp; B.Sc.<small>XeLaTeX Masterclass + วท.บ. Agri-Envi</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 8 Interactive Virtual Labs -->
+    <section id="simulators">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">03 / 8 Interactive Virtual Labs</div>
+            <h2 class="section-title">ห้องปฏิบัติการเสมือนจริง 8 ฐานการเรียนรู้</h2>
+            <p class="section-desc">
+              คลิกเปิดใช้งานห้องทดลองเสมือนจริงได้ทันทีจากระบบ <code>edge-xaiot-agrienvi/simulators</code> เพื่อประกอบการอบรมครู นักเรียน และเกษตรกร
+            </p>
+          </div>
+        </div>
+        <div id="simGrid" class="sim-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Live Interactive 4D-AgriEnvi xAI Reasoner -->
+    <section id="xai-lab">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">04 / Interactive Physics &amp; xAI Demo</div>
+            <h2 class="section-title">ทดลองจำลองสมองกลอธิบายได้ (4D-AgriEnvi xAI Reasoner)</h2>
+            <p class="section-desc">
+              ปรับค่าเซนเซอร์สภาพอากาศและดิน 2 ระดับความลึก เพื่อดูการคำนวณค่า <strong>VPD</strong>, <strong>CWSI</strong> และเหตุผลการตัดสินใจสั่งการปั๊มน้ำ/พ่นหมอกแบบโปร่งใส
+            </p>
+          </div>
+        </div>
+
+        <div class="xai-panel">
+          <div>
+            <div class="slider-group">
+              <div class="slider-header"><span>🌡️ อุณหภูมิอากาศ (SHT45 Air Temp)</span><strong id="valTemp">32.00 °C</strong></div>
+              <input id="inTemp" type="range" min="18" max="42" step="0.5" value="32">
+            </div>
+            <div class="slider-group">
+              <div class="slider-header"><span>💧 ความชื้นสัมพัทธ์อากาศ (SHT45 RH)</span><strong id="valRh">58.00 %</strong></div>
+              <input id="inRh" type="range" min="25" max="95" step="1" value="58">
+            </div>
+            <div class="slider-group">
+              <div class="slider-header"><span>🌱 ความชื้นผิวดินชั้นตื้น 0–10 cm (Soil Stick)</span><strong id="valSoilSurf">36.0 %</strong></div>
+              <input id="inSoilSurf" type="range" min="10" max="90" step="1" value="36">
+            </div>
+            <div class="slider-group">
+              <div class="slider-header"><span>🪴 ความชื้นเขตรากลึก 10–30 cm (Soil 7-in-1)</span><strong id="valSoilRoot">44.0 %</strong></div>
+              <input id="inSoilRoot" type="range" min="10" max="90" step="1" value="44">
+            </div>
+            <div class="slider-group" style="margin-bottom:0;">
+              <div class="slider-header"><span>☀️ ความเข้มแสงสังเคราะห์ (BH1750 PAR)</span><strong id="valPar">920 µmol/m²/s</strong></div>
+              <input id="inPar" type="range" min="0" max="2000" step="20" value="920">
+            </div>
+          </div>
+
+          <div>
+            <div class="xai-metrics">
+              <div class="xai-metric-box">
+                <div id="outVpd" class="val">1.99 kPa</div>
+                <div class="lbl">Vapor Pressure Deficit</div>
+              </div>
+              <div class="xai-metric-box">
+                <div id="outCwsi" class="val">35 %</div>
+                <div class="lbl">Crop Water Stress (CWSI)</div>
+              </div>
+              <div class="xai-metric-box">
+                <div id="outPump" class="val">63 วินาที</div>
+                <div class="lbl">สั่งการปั๊มน้ำแนะนำ</div>
+              </div>
+            </div>
+
+            <div id="xaiDecisionBox" class="xai-decision-box">
+              <h4 id="xaiDecisionTitle" style="margin-bottom:6px;">กำลังวิเคราะห์...</h4>
+              <p id="xaiDecisionText" style="font-size:0.88rem;color:var(--text-secondary);"></p>
+            </div>
+
+            <div style="font-family:var(--font-display);font-size:0.84rem;color:var(--text-muted);margin-bottom:8px;">
+              น้ำหนักปัจจัยในการตัดสินใจ (xAI Feature Attribution)
+            </div>
+            <div class="xai-bars">
+              <div class="xai-bar-row">
+                <span>เขตรากลึก (Rootzone)</span>
+                <div class="xai-bar-track"><div id="barRoot" class="xai-bar-fill" style="width:35%"></div></div>
+                <span id="pctRoot" style="font-family:var(--font-mono);text-align:right;">35%</span>
+              </div>
+              <div class="xai-bar-row">
+                <span>ผิวดิน (Surface Stick)</span>
+                <div class="xai-bar-track"><div id="barSurf" class="xai-bar-fill" style="width:25%"></div></div>
+                <span id="pctSurf" style="font-family:var(--font-mono);text-align:right;">25%</span>
+              </div>
+              <div class="xai-bar-row">
+                <span>ความเครียดอากาศ (VPD)</span>
+                <div class="xai-bar-track"><div id="barVpd" class="xai-bar-fill" style="width:28%"></div></div>
+                <span id="pctVpd" style="font-family:var(--font-mono);text-align:right;">28%</span>
+              </div>
+              <div class="xai-bar-row">
+                <span>ภาระรังสีแสง (PAR)</span>
+                <div class="xai-bar-track"><div id="barPar" class="xai-bar-fill" style="width:12%"></div></div>
+                <span id="pctPar" style="font-family:var(--font-mono);text-align:right;">12%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: 4-Phase Development Roadmap -->
+    <section id="roadmap">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">05 / Systematic Development Roadmap 2569–2570</div>
+            <h2 class="section-title">แผนพัฒนาและขับเคลื่อนระบบนิเวศอย่างเป็นระบบ 4 ระยะ</h2>
+            <p class="section-desc">
+              สามารถคลิกติ๊กติดตามความก้าวหน้าแต่ละรายการได้ทันที (บันทึกอัตโนมัติในเบราว์เซอร์) พร้อมปุ่มส่งออกสถานะเป็น JSON
+            </p>
+          </div>
+        </div>
+
+        <div class="roadmap-summary">
+          <div class="progress-wrap">
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-display);font-size:0.9rem;">
+              <span>ความก้าวหน้าแผนแม่บท LEQs × xAI Agri-Envi 2027</span>
+              <strong id="roadmapPct" style="color:var(--emerald-bright);">0%</strong>
+            </div>
+            <div class="progress-bar-bg">
+              <div id="roadmapFill" class="progress-bar-fill" style="width:0%"></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button class="btn btn-outline btn-sm" onclick="exportRoadmapJson()">ส่งออก JSON</button>
+            <button class="btn btn-outline btn-sm" onclick="resetRoadmap()">รีเซ็ตค่าเริ่มต้น</button>
+          </div>
+        </div>
+
+        <div id="roadmapGrid" class="roadmap-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 6: Research Team (6 Members) -->
+    <section id="team">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">06 / LEQs × xAI Core Research Team</div>
+            <h2 class="section-title">คณะทำงานและทีมวิจัย LEQs × xAI Agri-Envi (6 ท่าน)</h2>
+            <p class="section-desc">
+              บูรณาการความเชี่ยวชาญครบทั้ง 4 ทรงกลมสิ่งแวดล้อม (ดิน น้ำ อากาศ ชีวมณฑล) เคมีประยุกต์ จุลชีววิทยา พฤกษศาสตร์ สิ่งแวดล้อม และ Edge xAIoT
+              นำโดย <strong>รศ.ดร.นันทพร มูลรังษี (หัวหน้าทีม)</strong>
+            </p>
+          </div>
+        </div>
+        <div id="teamGrid" class="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: 7 UN SDGs -->
+    <section id="sdgs">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">07 / Sustainable Development Impact</div>
+            <h2 class="section-title">ความสอดคล้องกับเป้าหมายการพัฒนาที่ยั่งยืน 7 ประการ (UN SDGs)</h2>
+          </div>
+        </div>
+        <div id="sdgGrid" class="sdg-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong class="font-display" style="color:var(--emerald-bright);">LEQs × xAI Agri-Envi 2027 Master Ecosystem Hub</strong>
+        <p style="font-size:0.84rem;color:var(--text-muted);margin-top:4px;">
+          รศ.ดร.นันทพร มูลรังษี (หัวหน้าทีม) และคณะทำงานศูนย์ LEQs 6 ท่าน • คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="http://14.207.141.164/edge-xaiot-agrienvi/download/" target="_blank" rel="noopener">Download APK/IPA</a>
+        <a href="https://scicenter.rbru.ac.th/globe2027/" target="_blank" rel="noopener">GLOBE 2027 Cloud</a>
+        <a href="https://github.com/Tsanaphy2023/JC-AGRITecH2026" target="_blank" rel="noopener">GitHub Tsanaphy2023</a>
+        <a href="/_shortcuts/globe2027/admin.php" target="_blank" rel="noopener">GLOBE Admin CMS</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Asset Details Modal -->
+  <div id="assetModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle"></h3>
+          <div id="modalSubtitle" style="font-size:0.86rem;color:var(--emerald-bright);"></div>
+        </div>
+        <button id="modalCloseBtn" class="modal-close" aria-label="ปิด">✕</button>
+      </div>
+      <p id="modalDesc" style="font-size:0.92rem;color:var(--text-secondary);"></p>
+      <div style="font-size:0.8rem;color:var(--text-muted);margin-top:14px;">ตำแหน่งโฟลเดอร์ / ไฟล์จริงในเครื่อง:</div>
+      <div id="modalPath" class="path-box"></div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button id="modalCopyPath" class="btn btn-primary btn-sm">คัดลอก Path</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

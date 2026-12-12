@@ -1,0 +1,56 @@
+/* หน่วยบริการวิเคราะห์คุณภาพสิ่งแวดล้อมเพื่อท้องถิ่น — ธีมสว่าง ตัวอักษรใหญ่ contrast สูง
+   ใช้เฉพาะหน้าสาธารณะของ services/ (index.php, quote.php, certificate.php, status.php)
+   หน้า research/หลัก (index.html เดิม) และ admin/ ยังคงธีมมืดเดิมไม่แก้ไข */
+
+:root {
+  --bg-deep: #f3f8f5;
+  --bg-surface: #ffffff;
+  --bg-card: #ffffff;
+  --bg-card-hover: #eef6f1;
+  --border-subtle: rgba(13, 110, 74, 0.22);
+  --border-glow: rgba(13, 110, 74, 0.55);
+  --emerald: #0d8f5f;
+  --emerald-bright: #047a4d;
+  --cyan: #0e7490;
+  --gold: #b45309;
+  --rose: #be123c;
+  --text-primary: #0b1f16;
+  --text-secondary: #2f4a3d;
+  --text-muted: #51685c;
+  --shadow-glow: 0 12px 30px -10px rgba(13, 110, 74, 0.2);
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 15% -10%, rgba(13, 110, 74, 0.06), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 85% 15%, rgba(14, 116, 144, 0.05), transparent 55%),
+    radial-gradient(ellipse 70% 40% at 50% 100%, rgba(13, 110, 74, 0.04), transparent 60%);
+}
+
+body::before {
+  background-image:
+    linear-gradient(rgba(13, 110, 74, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 110, 74, 0.04) 1px, transparent 1px);
+}
+
+.svc-card, .quote-box, .cert-box, .status-box, .svc-table-wrap, .svc-form, .svc-summary-bar {
+  box-shadow: 0 2px 10px rgba(11, 31, 22, 0.06);
+}
+
+.btn.btn-sm:not(.btn-primary) {
+  border-color: var(--border-glow);
+  background: var(--bg-card-hover);
+  color: var(--emerald-bright);
+}
+
+.svc-tab {
+  box-shadow: 0 1px 4px rgba(11, 31, 22, 0.05);
+}
+
+.svc-panel-intro, .svc-form label, table.svc-table td, table.svc-table th, .quote-box td, .cert-box td {
+  font-size: 1rem;
+}

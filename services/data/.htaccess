@@ -1,0 +1,9 @@
+# บล็อกการเข้าถึงไฟล์ในโฟลเดอร์นี้ผ่าน HTTP โดยตรง (services.db มีข้อมูลลูกค้าจริง)
+# แอปยังเข้าถึงไฟล์เหล่านี้ได้ตามปกติผ่าน PHP/PDO ในระดับไฟล์ระบบ ไม่กระทบการทำงาน
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order deny,allow
+    Deny from all
+</IfModule>
