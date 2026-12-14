@@ -22,7 +22,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   initAcronymPills();
   initXaiSimulator();
   initModal();
+  initCloudConfigModal();
   await loadCatalog();
+  await initCloudSync();
 });
 
 async function loadCatalog() {
@@ -316,7 +318,166 @@ window.toggleTask = function(taskId) {
   roadmapState[taskId] = !roadmapState[taskId];
   saveRoadmapState();
   renderRoadmap();
+  syncTaskToCloud(taskId, roadmapState[taskId]);
 };
+
+/* ---------- Google Sheets Cloud Sync (Real-Time + Offline Queue) ---------- */
+function setCloudStatus(text, state) {
+  const el = document.getElementById('cloudSyncStatus');
+  if (!el) return;
+  el.textContent = text;
+  el.dataset.state = state || 'idle';
+}
+
+function applyCloudRoadmapRows(rows) {
+  if (!Array.isArray(rows) || !rows.length) return;
+  let changed = false;
+  rows.forEach(r => {
+    const id = String(r.task_id || '').trim();
+    if (!id) return;
+    const val = String(r.done) === '1' || r.done === true || String(r.done).toLowerCase() === 'true';
+    if (roadmapState[id] !== val) {
+      roadmapState[id] = val;
+      changed = true;
+    }
+  });
+  if (changed) {
+    saveRoadmapState();
+    renderRoadmap();
+  }
+}
+
+async function pullRoadmapFromCloud() {
+  if (!window.GSheetsDB || !GSheetsDB.getUrl()) {
+    setCloudStatus('☁️ Local Mode', 'idle');
+    return;
+  }
+  const res = await GSheetsDB.list('RoadmapProgress');
+  const pending = GSheetsDB.getPendingCount();
+  if (res && res.ok && !res.offline) {
+    applyCloudRoadmapRows(res.rows);
+    setCloudStatus(pending ? `🟡 ซิงก์แล้ว (ค้างส่ง ${pending})` : '🟢 ซิงก์ Google Sheets แล้ว', pending ? 'warn' : 'ok');
+  } else {
+    setCloudStatus(pending ? `🟡 ออฟไลน์ (ค้างส่ง ${pending})` : '🔴 ออฟไลน์ (ใช้แคชในเครื่อง)', 'offline');
+  }
+}
+
+async function syncTaskToCloud(taskId, isDone) {
+  if (!window.GSheetsDB || !GSheetsDB.getUrl()) return;
+  setCloudStatus('🔄 กำลังซิงก์...', 'syncing');
+  const res = await GSheetsDB.upsert('RoadmapProgress', 'task_id', {
+    task_id: taskId,
+    done: isDone ? '1' : '0',
+    updated_by: 'web'
+  });
+  if (res && res.queued) {
+    setCloudStatus(`🟡 รอซิงก์ (${res.pending})`, 'warn');
+  } else if (res && res.ok) {
+    setCloudStatus('🟢 ซิงก์ Google Sheets แล้ว', 'ok');
+  } else {
+    setCloudStatus('🔴 ซิงก์ไม่สำเร็จ', 'offline');
+  }
+}
+
+async function initCloudSync() {
+  if (!window.GSheetsDB) return;
+  const cfg = await GSheetsDB.init('data/cloud-config.json');
+  if (!cfg.active_url) {
+    setCloudStatus('☁️ Local Mode', 'idle');
+    return;
+  }
+  setCloudStatus('🔄 เชื่อมต่อ Google Sheets...', 'syncing');
+  await GSheetsDB.flushQueue();
+  await pullRoadmapFromCloud();
+  GSheetsDB.startPolling('RoadmapProgress', (res) => {
+    applyCloudRoadmapRows(res.rows);
+    const pending = GSheetsDB.getPendingCount();
+    setCloudStatus(pending ? `🟡 ซิงก์แล้ว (ค้างส่ง ${pending})` : '🟢 ซิงก์ Google Sheets แล้ว', pending ? 'warn' : 'ok');
+  }, cfg.poll_interval_ms || 15000);
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && GSheetsDB.getUrl()) {
+      pullRoadmapFromCloud().catch(() => {});
+    }
+  });
+}
+
+function initCloudConfigModal() {
+  const modal = document.getElementById('cloudConfigModal');
+  const closeBtn = document.getElementById('cloudModalCloseBtn');
+  const input = document.getElementById('cloudGasUrlInput');
+  const resultEl = document.getElementById('cloudTestResult');
+  const testBtn = document.getElementById('cloudTestBtn');
+  const saveBtn = document.getElementById('cloudSaveBtn');
+  const clearBtn = document.getElementById('cloudClearBtn');
+  if (!modal) return;
+
+  const close = () => modal.classList.remove('open');
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+
+  window.openCloudConfigModal = function() {
+    if (input && window.GSheetsDB) input.value = GSheetsDB.getUrl();
+    if (resultEl) {
+      const pending = window.GSheetsDB ? GSheetsDB.getPendingCount() : 0;
+      resultEl.textContent = pending ? `มีรายการรอซิงก์ในคิวออฟไลน์ ${pending} รายการ` : '';
+      resultEl.style.color = 'var(--text-muted)';
+    }
+    modal.classList.add('open');
+  };
+
+  if (testBtn) {
+    testBtn.addEventListener('click', async () => {
+      const url = (input && input.value || '').trim();
+      if (!url) {
+        if (resultEl) { resultEl.textContent = 'กรุณากรอก URL ของ Apps Script ก่อนทดสอบ'; resultEl.style.color = '#fbbf24'; }
+        return;
+      }
+      if (resultEl) { resultEl.textContent = 'กำลังทดสอบเชื่อมต่อ (ping)...'; resultEl.style.color = 'var(--text-muted)'; }
+      const prev = GSheetsDB.getUrl();
+      GSheetsDB.setUrl(url);
+      const res = await GSheetsDB.ping();
+      if (res && res.ok) {
+        if (resultEl) {
+          resultEl.textContent = `✅ เชื่อมต่อสำเร็จ (${res.service || 'GSheets DB'}) — ตาราง: ${(res.tables || []).join(', ')}`;
+          resultEl.style.color = 'var(--emerald-bright)';
+        }
+      } else {
+        GSheetsDB.setUrl(prev);
+        if (resultEl) {
+          resultEl.textContent = `❌ เชื่อมต่อไม่สำเร็จ: ${(res && res.error) || 'ตรวจสอบสิทธิ์ Deploy เป็น Anyone'}`;
+          resultEl.style.color = '#f87171';
+        }
+      }
+    });
+  }
+
+  if (saveBtn) {
+    saveBtn.addEventListener('click', async () => {
+      const url = (input && input.value || '').trim();
+      GSheetsDB.setUrl(url);
+      close();
+      if (url) {
+        showToast('บันทึก Google Sheets URL แล้ว กำลังซิงก์ข้อมูล...');
+        await initCloudSync();
+      } else {
+        GSheetsDB.stopPolling('RoadmapProgress');
+        setCloudStatus('☁️ Local Mode', 'idle');
+        showToast('สลับกลับเป็นโหมด Local เรียบร้อย');
+      }
+    });
+  }
+
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      GSheetsDB.setUrl('');
+      if (input) input.value = GSheetsDB.getUrl();
+      GSheetsDB.stopPolling('RoadmapProgress');
+      setCloudStatus(GSheetsDB.getUrl() ? '🔄 พร้อมเชื่อมต่อ' : '☁️ Local Mode', 'idle');
+      if (resultEl) { resultEl.textContent = 'ล้างค่า URL เฉพาะเครื่องแล้ว'; resultEl.style.color = 'var(--text-muted)'; }
+    });
+  }
+}
 
 window.resetRoadmap = function() {
   localStorage.removeItem(STORAGE_KEY);
@@ -340,14 +501,62 @@ window.exportRoadmapJson = function() {
 };
 
 /* ---------- Team (6 Members) ---------- */
+const TEAM_PHOTO_MODE_KEY = 'leqs_team_photo_mode';
+let teamPhotoMode = (() => {
+  try {
+    return localStorage.getItem(TEAM_PHOTO_MODE_KEY) === 'cartoon' ? 'cartoon' : 'real';
+  } catch (_) {
+    return 'real';
+  }
+})();
+
+function syncTeamPhotoToggleUI() {
+  const wrap = document.getElementById('teamPhotoToggle');
+  if (!wrap) return;
+  wrap.querySelectorAll('.photo-toggle-btn').forEach(btn => {
+    const active = btn.dataset.mode === teamPhotoMode;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+}
+
+function setTeamPhotoMode(mode) {
+  teamPhotoMode = mode === 'cartoon' ? 'cartoon' : 'real';
+  try { localStorage.setItem(TEAM_PHOTO_MODE_KEY, teamPhotoMode); } catch (_) {}
+  syncTeamPhotoToggleUI();
+  document.querySelectorAll('#teamGrid .team-card').forEach(card => {
+    const img = card.querySelector('.team-avatar img');
+    const btn = card.querySelector('.avatar-swap-btn');
+    if (!img) return;
+    const isCartoon = teamPhotoMode === 'cartoon' && img.dataset.cartoon;
+    img.src = isCartoon ? img.dataset.cartoon : img.dataset.real;
+    img.classList.toggle('is-real', !isCartoon);
+    card.dataset.photoMode = isCartoon ? 'cartoon' : 'real';
+    if (btn) {
+      btn.textContent = isCartoon ? '📷' : '✨';
+      btn.title = isCartoon ? 'สลับเป็นภาพจริง' : 'สลับเป็นภาพ 3D';
+      btn.setAttribute('aria-label', btn.title);
+    }
+  });
+}
+
 function renderTeam() {
   const grid = document.getElementById('teamGrid');
   if (!grid || !catalogData || !catalogData.team) return;
-  grid.innerHTML = catalogData.team.map(m => `
-    <article class="team-card ${m.isLeader ? 'is-leader' : ''}" style="--member-accent:${m.accent}">
+  const isCartoon = teamPhotoMode === 'cartoon';
+  grid.innerHTML = catalogData.team.map(m => {
+    const realSrc = m.photo;
+    const cartoonSrc = m.photoCartoon || m.photo;
+    const activeSrc = isCartoon ? cartoonSrc : realSrc;
+    const hasAlt = Boolean(m.photoCartoon && m.photoCartoon !== m.photo);
+    return `
+    <article class="team-card ${m.isLeader ? 'is-leader' : ''}" data-photo-mode="${isCartoon ? 'cartoon' : 'real'}" style="--member-accent:${m.accent}">
       ${m.isLeader ? '<span class="leader-ribbon">👑 หัวหน้าทีม</span>' : ''}
-      <div class="team-avatar">
-        <img src="${m.photo}" alt="${escapeHtml(m.nameTh)}" loading="lazy">
+      <div class="team-avatar-wrap">
+        <div class="team-avatar">
+          <img src="${activeSrc}" data-real="${realSrc}" data-cartoon="${cartoonSrc}" class="${isCartoon ? '' : 'is-real'}" alt="${escapeHtml(m.nameTh)}" loading="lazy">
+        </div>
+        ${hasAlt ? `<button type="button" class="avatar-swap-btn" title="${isCartoon ? 'สลับเป็นภาพจริง' : 'สลับเป็นภาพ 3D'}" aria-label="${isCartoon ? 'สลับเป็นภาพจริง' : 'สลับเป็นภาพ 3D'}">${isCartoon ? '📷' : '✨'}</button>` : ''}
       </div>
       <span class="team-sphere">${escapeHtml(m.sphere)}</span>
       <h3>${escapeHtml(m.nameTh)}</h3>
@@ -361,7 +570,38 @@ function renderTeam() {
         ดูประวัติการศึกษาและงานวิจัย →
       </a>
     </article>
-  `).join('');
+  `;
+  }).join('');
+
+  syncTeamPhotoToggleUI();
+
+  const toggleWrap = document.getElementById('teamPhotoToggle');
+  if (toggleWrap && !toggleWrap.dataset.bound) {
+    toggleWrap.dataset.bound = '1';
+    toggleWrap.addEventListener('click', (e) => {
+      const btn = e.target.closest('.photo-toggle-btn');
+      if (!btn) return;
+      setTeamPhotoMode(btn.dataset.mode);
+    });
+  }
+
+  if (!grid.dataset.swapBound) {
+    grid.dataset.swapBound = '1';
+    grid.addEventListener('click', (e) => {
+      const btn = e.target.closest('.avatar-swap-btn');
+      if (!btn) return;
+      const card = btn.closest('.team-card');
+      const img = card && card.querySelector('.team-avatar img');
+      if (!img) return;
+      const nextCartoon = card.dataset.photoMode !== 'cartoon';
+      img.src = nextCartoon ? img.dataset.cartoon : img.dataset.real;
+      img.classList.toggle('is-real', !nextCartoon);
+      card.dataset.photoMode = nextCartoon ? 'cartoon' : 'real';
+      btn.textContent = nextCartoon ? '📷' : '✨';
+      btn.title = nextCartoon ? 'สลับเป็นภาพจริง' : 'สลับเป็นภาพ 3D';
+      btn.setAttribute('aria-label', btn.title);
+    });
+  }
 }
 
 /* ---------- SDGs ---------- */

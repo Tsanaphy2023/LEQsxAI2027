@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/cloud-sync.js"></script>
 </head>
 <body>
 
@@ -328,17 +329,21 @@
 
         <div class="roadmap-summary">
           <div class="progress-wrap">
-            <div style="display:flex;justify-content:space-between;font-family:var(--font-display);font-size:0.9rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:var(--font-display);font-size:0.9rem;">
               <span>ความก้าวหน้าแผนแม่บท LEQs × xAI Agri-Envi 2027</span>
-              <strong id="roadmapPct" style="color:var(--emerald-bright);">0%</strong>
+              <div class="cloud-sync-bar">
+                <span id="cloudSyncStatus" class="cloud-status-pill" title="สถานะการเชื่อมต่อ Google Sheets">☁️ Local Mode</span>
+                <strong id="roadmapPct" style="color:var(--emerald-bright);">0%</strong>
+              </div>
             </div>
             <div class="progress-bar-bg">
               <div id="roadmapFill" class="progress-bar-fill" style="width:0%"></div>
             </div>
           </div>
-          <div style="display:flex;gap:10px;">
-            <button class="btn btn-outline btn-sm" onclick="exportRoadmapJson()">ส่งออก JSON</button>
-            <button class="btn btn-outline btn-sm" onclick="resetRoadmap()">รีเซ็ตค่าเริ่มต้น</button>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline btn-sm" onclick="openCloudConfigModal()">☁️ Google Sheets</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="exportRoadmapJson()">ส่งออก JSON</button>
+            <button type="button" class="btn btn-outline btn-sm" onclick="resetRoadmap()">รีเซ็ตค่าเริ่มต้น</button>
           </div>
         </div>
 
@@ -357,6 +362,10 @@
               บูรณาการความเชี่ยวชาญครบทั้ง 4 ทรงกลมสิ่งแวดล้อม (ดิน น้ำ อากาศ ชีวมณฑล) เคมีประยุกต์ จุลชีววิทยา พฤกษศาสตร์ สิ่งแวดล้อม และ Edge xAIoT
               นำโดย <strong>รศ.ดร.นันทพร มูลรังษี (หัวหน้าทีม)</strong>
             </p>
+          </div>
+          <div class="team-photo-toggle" id="teamPhotoToggle" role="group" aria-label="สลับรูปแบบภาพทีมงาน">
+            <button type="button" class="photo-toggle-btn active" data-mode="real" aria-pressed="true">📷 ภาพจริง</button>
+            <button type="button" class="photo-toggle-btn" data-mode="cartoon" aria-pressed="false">✨ ภาพ 3D</button>
           </div>
         </div>
         <div id="teamGrid" class="team-grid"></div>
@@ -410,6 +419,30 @@
       <div id="modalPath" class="path-box"></div>
       <div style="display:flex;justify-content:flex-end;gap:10px;">
         <button id="modalCopyPath" class="btn btn-primary btn-sm">คัดลอก Path</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cloud Sync (Google Sheets) Config Modal -->
+  <div id="cloudConfigModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cloudModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <h3 id="cloudModalTitle">☁️ เชื่อมต่อ Google Sheets Real-Time DB</h3>
+          <div style="font-size:0.84rem;color:var(--emerald-bright);">GitHub Pages Static Web ↔ Google Apps Script Web App</div>
+        </div>
+        <button id="cloudModalCloseBtn" type="button" class="modal-close" aria-label="ปิด">✕</button>
+      </div>
+      <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:12px;">
+        วาง URL ของ Google Apps Script Web App (ลงท้ายด้วย <code>/exec</code>) เพื่อซิงก์ข้อมูลแผนพัฒนาแบบเรียลไทม์ (อ่านคู่มือได้ที่ <code>cloud/SETUP_GSHEETS.md</code>)
+      </p>
+      <label for="cloudGasUrlInput" style="display:block;font-size:0.82rem;color:var(--text-muted);margin-bottom:6px;">Google Apps Script Web App URL:</label>
+      <input id="cloudGasUrlInput" class="cloud-input" type="url" placeholder="https://script.google.com/macros/s/.../exec" autocomplete="off">
+      <div id="cloudTestResult" style="font-size:0.82rem;margin:10px 0 14px;color:var(--text-muted);"></div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;">
+        <button id="cloudClearBtn" type="button" class="btn btn-outline btn-sm">ล้างค่าเฉพาะเครื่อง</button>
+        <button id="cloudTestBtn" type="button" class="btn btn-outline btn-sm">ทดสอบ Ping</button>
+        <button id="cloudSaveBtn" type="button" class="btn btn-primary btn-sm">บันทึกและซิงก์ทันที</button>
       </div>
     </div>
   </div>

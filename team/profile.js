@@ -2,33 +2,85 @@
    Individual Researcher Sub-Site Renderer
    ========================================================================== */
 
+const TEAM_PHOTO_MODE_KEY = 'leqs_team_photo_mode';
+let profilePhotoMode = (() => {
+  try {
+    return localStorage.getItem(TEAM_PHOTO_MODE_KEY) === 'cartoon' ? 'cartoon' : 'real';
+  } catch (_) {
+    return 'real';
+  }
+})();
+
+let allMembersCache = [];
+let currentMemberCache = null;
+
 document.addEventListener('DOMContentLoaded', async () => {
   const memberId = window.MEMBER_ID || new URLSearchParams(window.location.search).get('id') || 'nantaporn';
   try {
     const res = await fetch('../data/team_profiles.json');
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
+    allMembersCache = data.members;
     const member = data.members.find(m => m.id === memberId) || data.members[0];
+    currentMemberCache = member;
     renderProfile(member);
     renderSwitcher(data.members, member.id);
   } catch (err) {
     console.error('Failed to load team_profiles.json', err);
     const root = document.getElementById('profileRoot');
     if (root) {
-      root.innerHTML = `<div class="info-panel" style="text-align:center;">ไม่สามารถโหลดข้อมูลโปรไฟล์ได้ กรุณาเปิดผ่าน XAMPP (<code>http://localhost/LOQs-xAI2027/team/${memberId}.html</code>)</div>`;
+      root.innerHTML = `<div class="info-panel" style="text-align:center;">ไม่สามารถโหลดข้อมูลโปรไฟล์ได้ กรุณาเปิดผ่าน XAMPP (<code>http://localhost/LEQs-xAI2027/team/${memberId}.html</code>)</div>`;
     }
   }
 });
+
+function getMemberPhoto(m) {
+  const isCartoon = profilePhotoMode === 'cartoon' && m.photoCartoon;
+  return {
+    src: isCartoon ? m.photoCartoon : m.photo,
+    isReal: !isCartoon
+  };
+}
+
+function toggleProfilePhotoMode() {
+  profilePhotoMode = profilePhotoMode === 'cartoon' ? 'real' : 'cartoon';
+  try { localStorage.setItem(TEAM_PHOTO_MODE_KEY, profilePhotoMode); } catch (_) {}
+  if (currentMemberCache) {
+    const img = document.getElementById('profileHeroPhoto');
+    const btn = document.getElementById('profilePhotoToggleBtn');
+    const { src, isReal } = getMemberPhoto(currentMemberCache);
+    if (img) {
+      img.src = src;
+      img.classList.toggle('is-real', isReal);
+    }
+    if (btn) {
+      btn.textContent = isReal ? '✨ สลับเป็นภาพ 3D' : '📷 สลับเป็นภาพจริง';
+      btn.setAttribute('aria-pressed', isReal ? 'false' : 'true');
+    }
+  }
+  if (allMembersCache.length && currentMemberCache) {
+    renderSwitcher(allMembersCache, currentMemberCache.id);
+  }
+}
 
 function renderProfile(m) {
   document.title = `${m.nameTh} | ทีมวิจัย LEQs × xAI Agri-Envi 2027`;
   const root = document.getElementById('profileRoot');
   if (!root) return;
+  const { src, isReal } = getMemberPhoto(m);
+  const hasAlt = Boolean(m.photoCartoon && m.photoCartoon !== m.photo);
 
   root.innerHTML = `
     <div class="profile-banner ${m.isLeader ? 'is-leader' : ''}" style="--member-accent:${m.accent}">
-      <div class="profile-photo-wrap">
-        <img class="profile-photo" src="${m.photo}" alt="${esc(m.nameTh)}">
+      <div class="profile-photo-col">
+        <div class="profile-photo-wrap">
+          <img id="profileHeroPhoto" class="profile-photo ${isReal ? 'is-real' : ''}" src="${src}" alt="${esc(m.nameTh)}">
+        </div>
+        ${hasAlt ? `
+          <button type="button" id="profilePhotoToggleBtn" class="profile-photo-toggle" aria-pressed="${isReal ? 'false' : 'true'}">
+            ${isReal ? '✨ สลับเป็นภาพ 3D' : '📷 สลับเป็นภาพจริง'}
+          </button>
+        ` : ''}
       </div>
       <div>
         <div class="profile-badges">
@@ -114,17 +166,25 @@ function renderProfile(m) {
       </section>
     </div>
   `;
+
+  const toggleBtn = document.getElementById('profilePhotoToggleBtn');
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', toggleProfilePhotoMode);
+  }
 }
 
 function renderSwitcher(members, currentId) {
   const wrap = document.getElementById('teamSwitcher');
   if (!wrap) return;
-  wrap.innerHTML = members.map(m => `
+  wrap.innerHTML = members.map(m => {
+    const { src, isReal } = getMemberPhoto(m);
+    return `
     <a class="switcher-item ${m.id === currentId ? 'current' : ''}" href="${m.id}.html">
-      <img src="${m.photo}" alt="${esc(m.nameTh)}">
+      <img src="${src}" class="${isReal ? 'is-real' : ''}" alt="${esc(m.nameTh)}">
       <span>${m.isLeader ? '👑 ' : ''}${esc(m.nameTh)}</span>
     </a>
-  `).join('');
+  `;
+  }).join('');
 }
 
 function esc(str) {

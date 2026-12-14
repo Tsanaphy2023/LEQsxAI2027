@@ -328,7 +328,8 @@
       "isLeader": true,
       "sphere": "HYDROSPHERE • อุทกมณฑล & น้ำ",
       "accent": "#f59e0b",
-      "photo": "assets/images/team/speaker_nantaporn.png",
+      "photo": "assets/images/team/real/real_nantaporn.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_nantaporn.jpg",
       "affiliation": "คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "เคมีประยุกต์, วิทยาศาสตร์ทางน้ำ, อุทกวิทยาสิ่งแวดล้อม (Hydrosphere) และการประเมินคุณภาพน้ำเพื่อการชลประทานเกษตร",
       "tags": ["หัวหน้าทีม", "Hydrosphere", "เคมีประยุกต์", "Water Quality"]
@@ -341,7 +342,8 @@
       "isLeader": false,
       "sphere": "EDGE xAIoT • ฟิสิกส์ & ปัญญาประดิษฐ์",
       "accent": "#10b981",
-      "photo": "assets/images/team/speaker_chewa.png",
+      "photo": "assets/images/team/real/real_chewa.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_chewa.jpg",
       "affiliation": "สาขาวิชาฟิสิกส์ คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "AIoT เกษตรอัจฉริยะ, Edge AI (TinyML), ML-DL-OpenCV, ฟิสิกส์ประยุกต์, Environmental Sensing, HandySense ESP32 และ Thailand GLOBE Trainer",
       "tags": ["Edge xAI", "TinyML", "ESP32-S3", "GLOBE Trainer"]
@@ -354,7 +356,8 @@
       "isLeader": false,
       "sphere": "PEDOSPHERE • ธรณีมณฑล & ดิน",
       "accent": "#f97316",
-      "photo": "assets/images/team/speaker_jiraporn.png",
+      "photo": "assets/images/team/real/real_jirapat.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_jirapat.jpg",
       "affiliation": "สาขาวิชาจุลชีววิทยา คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "จุลชีววิทยาประยุกต์, ไมโครไบโอมในดิน (Soil Microbiome), พลวัตธาตุอาหาร NPK, pH & EC ดิน และระบบเกษตรอัจฉริยะ JC-AGRITecH",
       "tags": ["Pedosphere", "Soil Microbiome", "NPK/pH/EC", "Bio-Agri"]
@@ -367,7 +370,8 @@
       "isLeader": false,
       "sphere": "BIOSPHERE • ชีวมณฑล & พืช",
       "accent": "#ec4899",
-      "photo": "assets/images/team/speaker_namonruk.png",
+      "photo": "assets/images/team/real/real_namonrak.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_namonrak.jpg",
       "affiliation": "คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "พฤกษศาสตร์, ชีวมณฑล (Biosphere), ฟีโนโลยีของพืชผลไม้, ความหลากหลายทางชีวภาพ และการวินิจฉัยโรคพืชและแมลงศัตรูพืช",
       "tags": ["Biosphere", "Phenology", "Plant Health", "Biodiversity"]
@@ -380,7 +384,8 @@
       "isLeader": false,
       "sphere": "CLIMATE & CARBON • สิ่งแวดล้อม & คาร์บอน",
       "accent": "#06b6d4",
-      "photo": "assets/images/team/speaker_attaporn.png",
+      "photo": "assets/images/team/real/real_attakorn.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_attakorn.jpg",
       "affiliation": "สาขาวิชาวิทยาศาสตร์สิ่งแวดล้อม คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "วิทยาศาสตร์สิ่งแวดล้อม, การเปลี่ยนแปลงสภาพภูมิอากาศ, Carbon Footprint & Sequestration ในสวนผลไม้, AIoT และ Edge AI เพื่อสิ่งแวดล้อม",
       "tags": ["Climate Change", "Carbon LESS", "AIoT", "Envi Science"]
@@ -393,7 +398,8 @@
       "isLeader": false,
       "sphere": "ATMOSPHERE • บรรยากาศ & VPD",
       "accent": "#a855f7",
-      "photo": "assets/images/team/speaker_niphat.png",
+      "photo": "assets/images/team/real/real_nipat.jpg",
+      "photoCartoon": "assets/images/team/ghibli_pixar_nipat.jpg",
       "affiliation": "สาขาวิชาเคมีประยุกต์ คณะวิทยาศาสตร์และเทคโนโลยี มรภ.รำไพพรรณี",
       "expertise": "วิทยาศาสตร์และฟิสิกส์บรรยากาศ, สภาพอากาศจุลภาค (Microclimate), Vapor Pressure Deficit (VPD), ก๊าซเรือนกระจก และ Carbon Footprint",
       "tags": ["Atmosphere", "Microclimate", "VPD", "Carbon Footprint"]

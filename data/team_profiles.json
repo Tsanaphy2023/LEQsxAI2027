@@ -10,7 +10,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "HYDROSPHERE • อุทกมณฑล & เคมีวิเคราะห์",
       "accent": "#f59e0b",
-      "photo": "../assets/images/team/speaker_nantaporn.png",
+      "photo": "../assets/images/team/real/real_nantaporn.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_nantaporn.jpg",
       "bio": "หัวหน้าทีมวิจัย LEQs × xAI Agri-Envi 2027 และผู้เชี่ยวชาญด้านเคมีวิเคราะห์ (Analytical Chemistry) เทคนิคการวิเคราะห์แบบไหล (Flow Injection Analysis) การวิเคราะห์ธาตุอาหารดินและพืช ตลอดจนการพัฒนาชุดทดสอบเชิงสีด้วยสมาร์ตโฟนเพื่อการเกษตรและสิ่งแวดล้อม",
       "education": [
         {
@@ -78,7 +79,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "EDGE xAIoT • ฟิสิกส์ประยุกต์ & ปัญญาประดิษฐ์",
       "accent": "#10b981",
-      "photo": "../assets/images/team/speaker_chewa.png",
+      "photo": "../assets/images/team/real/real_chewa.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_chewa.jpg",
       "bio": "สถาปนิกระบบนิเวศดิจิทัล LEQs × xAI Agri-Envi และ Thailand GLOBE Trainer เชี่ยวชาญด้านฟิสิกส์ประยุกต์ ฟิสิกส์เชิงคำนวณ สมองกลฝังตัว ESP32-S3 TinyML, Computer Vision (OpenCV/CNN) และแพลตฟอร์มเกษตรอัจฉริยะ Dual-Backend",
       "education": [
         {
@@ -159,7 +161,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "PEDOSPHERE • ธรณีมณฑล & จุลชีววิทยาดิน",
       "accent": "#f97316",
-      "photo": "../assets/images/team/speaker_jiraporn.png",
+      "photo": "../assets/images/team/real/real_jirapat.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_jirapat.jpg",
       "bio": "ผู้เชี่ยวชาญด้านจุลชีววิทยาสิ่งแวดล้อม การบำบัดมลพิษทางชีวภาพ (Bioremediation) ไมโครไบโอมในดิน (Soil Microbiome) และผู้ร่วมพัฒนาแพลตฟอร์มเกษตรอัจฉริยะ JC-AGRITecH + AI เพื่อพลวัตธาตุอาหารดินและเกษตรคาร์บอนต่ำ",
       "education": [
         {
@@ -240,7 +243,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "BIOSPHERE • ชีวมณฑล พืช & เชื้อราวิทยา",
       "accent": "#ec4899",
-      "photo": "../assets/images/team/speaker_namonruk.png",
+      "photo": "../assets/images/team/real/real_namonrak.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_namonrak.jpg",
       "bio": "ผู้เชี่ยวชาญด้านพฤกษศาสตร์ ชีววิทยาพืช เชื้อราวิทยา (Mycology) ราเอนโดไฟต์ และราไมคอร์ไรซา มีบทบาทสำคัญในการขับเคลื่อนมิติชีวมณฑล (Biosphere) ฟีโนโลยีไม้ผล การวินิจฉัยโรคพืช และการประเมินมวลชีวภาพสวนผลไม้",
       "education": [
         {
@@ -315,7 +319,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "CLIMATE & CARBON • สิ่งแวดล้อม & LESS/T-VER",
       "accent": "#06b6d4",
-      "photo": "../assets/images/team/speaker_attaporn.png",
+      "photo": "../assets/images/team/real/real_attakorn.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_attakorn.jpg",
       "bio": "ผู้เชี่ยวชาญด้านวิทยาศาสตร์สิ่งแวดล้อม การเปลี่ยนแปลงสภาพภูมิอากาศ เทคโนโลยีการจัดการขยะอินทรีย์ และที่ปรึกษาโครงการลดก๊าซเรือนกระจก (LESS) และคาร์บอนเครดิต (T-VER) สำหรับสวนผลไม้และชุมชนภาคตะวันออก",
       "education": [
         {
@@ -389,7 +394,8 @@
       "faculty": "คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยราชภัฏรำไพพรรณี",
       "sphere": "ATMOSPHERE • บรรยากาศ เคมี & VPD",
       "accent": "#a855f7",
-      "photo": "../assets/images/team/speaker_niphat.png",
+      "photo": "../assets/images/team/real/real_nipat.jpg",
+      "photoCartoon": "../assets/images/team/ghibli_pixar_nipat.jpg",
       "bio": "รองศาสตราจารย์ผู้เชี่ยวชาญด้านเคมีประยุกต์ วิศวกรรมเคมี การวิเคราะห์เชิงสีด้วยสมาร์ตโฟน การบำบัดโลหะหนักในน้ำเสีย วิทยาศาสตร์บรรยากาศ สภาพอากาศจุลภาค (VPD) และคาร์บอนฟุตพริ้นท์ (Carbon Footprint)",
       "education": [
         {

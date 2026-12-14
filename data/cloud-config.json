@@ -1,0 +1,7 @@
+{
+  "mode": "auto",
+  "gas_webapp_url": "",
+  "drive_json_filename": "leqs_xai2027_database_snapshot.json",
+  "poll_interval_ms": 15000,
+  "dual_sync_on_php": true
+}
